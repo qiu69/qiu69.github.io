@@ -201,6 +201,24 @@ html:lang(zh) .about-heading, html:lang(zh) #academic-content h2 { letter-spacin
   font: 600 13px/1.4 var(--site-font);
 }
 .venue-badge span { margin-left: .23em; font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) {
+  #publications .paper-media { position: relative; }
+  #publications .zoom-figure + .venue-badge {
+    position: absolute;
+    top: 4px;
+    left: -7px;
+    margin: 0;
+    padding: 3px 6px;
+    border-radius: 2px;
+    background: #002d72;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.2;
+    white-space: nowrap;
+    box-shadow: 0 2px 5px #0003, 0 2px 10px #0002;
+    pointer-events: none;
+  }
+}
 .pub-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
 .pub-chip, .pub-tags > span {
   padding: 3px 9px;
@@ -282,7 +300,7 @@ html[data-theme="dark"] #academic-content :is(#projects, #service) {
 #service h3 { margin: 1.5em 0 .65em; font-size: 17px; font-weight: 650; color: var(--ink); }
 #service ul { margin: 0; padding-left: 1.1em; list-style: disc; }
 #service li { padding-left: 4px; margin: 0 0 11px; }
-#service li::marker { color: var(--link); }
+html:not([data-theme="dark"]) #service li::marker { color: #000; }
 @media (max-width: 700px) {
   #academic-content :is(#projects, #service) { margin-bottom: 28px; }
   #service { padding-top: 28px; }
