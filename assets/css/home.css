@@ -97,15 +97,8 @@ body .glass-nav a[aria-current] { color: var(--link); }
     max-width: none;
     margin-bottom: 12px;
   }
-  .about-heading, .research-topics-heading {
-    display: block;
-    margin: 12px 0 0;
-    color: var(--ink);
-    font: 700 23px/1.25 var(--profile-font);
-    letter-spacing: normal;
-  }
-  .about-heading { text-transform: capitalize; }
-  .research-topics-heading { font-size: 20px; margin-top: 18px; }
+  .about-heading { text-transform: capitalize; margin-top: 12px; }
+  .research-topics-heading { margin-top: 18px; }
   .rednote-full { display: none; }
   .portrait-frame > img { width: clamp(88px, 24vw, 108px); }
   .profile-identity {
@@ -238,7 +231,7 @@ summary { cursor: pointer; color: var(--link); }
 .publication-tag-board .tag-count { opacity: .85; font-variant-numeric: tabular-nums; }
 #academic-content .author-key { color: var(--secondary); font-size: 14px; margin-top: 15px; }
 @media(max-width:700px) {
-  .publication-tag-board { grid-template-columns: minmax(0, 1fr); gap: 9px; padding: 14px; margin-top: 16px; font-size: 13px; }
+  .publication-tag-board { grid-template-columns: minmax(0, 1fr); gap: 9px; padding: 14px; margin-top: 16px; }
   .publication-tag-board [role="group"] { gap: 6px; }
   .publication-tag-board button { padding: 6px 8px; font-size: 12px; }
 }
@@ -305,7 +298,32 @@ html[data-theme="dark"] #academic-content :is(#projects, #service) {
 [data-theme="dark"] #awards .logo-neurips { filter: brightness(1.85); }
 [data-theme="dark"] #awards .logo-sigkdd { filter: brightness(1.45); mix-blend-mode: screen; }
 @media (max-width: 560px) {
-  #awards li { grid-template-columns: 31px 24px minmax(0, 1fr); gap: 7px; }
+  #awards li { grid-template-columns: max-content 24px minmax(0, 1fr); gap: 7px; }
+}
+/* Keep text at the same reading level consistent across mobile sections. */
+@media (max-width: 700px) {
+  .about-heading, #academic-content h2 {
+    font: 500 24px/1.25 var(--site-font);
+    letter-spacing: -.025em;
+  }
+  .research-topics-heading, #service h3 {
+    font: 550 20px/1.3 var(--site-font);
+    letter-spacing: -.015em;
+  }
+  #about .biography p, #academic-content .news-entry, #publications td p,
+  #projects ul, #service li, #awards li {
+    font: 400 16px/1.55 var(--site-font);
+    overflow-wrap: anywhere;
+  }
+  #about .biography p a, #academic-content .news-entry a,
+  #publications td p a, #service li a, #awards li a {
+    font-size: inherit;
+    line-height: inherit;
+  }
+  #publications papertitle { font-size: 18px; }
+  #publications .publication-authors, #all-news, .section-line a { font-size: 14px; }
+  #academic-content .news-date-badge, #awards time { font-size: 13px; }
+  #awards time { line-height: 24px; }
 }
 #visitor-map { margin: 32px auto 0; text-align: center; }
 #visitor-map figcaption { margin-bottom: 10px; font-size: 14px; color: var(--secondary); }
