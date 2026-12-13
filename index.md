@@ -21,6 +21,9 @@ My research interests cover Time Series Analysis and Deep Learning. I am current
 
 <div class="news-scrollbox">
   <ul class="news-list" dir="auto">
+    <li><strong>[Dec. 2026]</strong> I received the <strong>President Scholarship</strong> from East China Normal University.</li>
+    <li><strong>[Dec. 2026]</strong> Four of our papers have been accepted to <strong>AAAI 2027</strong>.</li>
+    <li><strong>[Nov. 2026]</strong> One of our papers has been accepted to <strong>SIGKDD 2027</strong>.</li>
     <li><strong>[Oct. 2026]</strong> I have been recognized as a <strong>NeurIPS 2026 Top Reviewer</strong>.</li>
     <li><strong>[Sep. 2026]</strong> Our paper "<a href="https://rdcu.be/N2CBSicSmYDa">TFB-2</a>: Benchmarking and Automated Ensemble for Time Series Forecasting" has been accepted by <strong>VLDB Journal (VLDBJ) 2027</strong>.</li>
     <li><strong>[Sep. 2026]</strong> Our paper "<a href="https://arxiv.org/pdf/2609.24444">WPBench</a>" has been accepted to <strong>ICDE 2027</strong>.</li>
@@ -110,6 +113,7 @@ My research interests cover Time Series Analysis and Deep Learning. I am current
 
 ## 🎖 Awards
 
+- **President Scholarship, East China Normal University**, 2026
 - **NeurIPS 2026 Top Reviewer**, 2026
 - **ICML 2026 Silver Reviewer Award**, 2026
 - **IJCAI 2026 Gold Tier Reviewer Award**, 2026
