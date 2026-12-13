@@ -1,0 +1,27 @@
+<section id="experience" class="page-section experience-section">
+  <h2>{% if is_zh %}教育经历{% else %}Experience{% endif %}</h2>
+  <ol class="experience-list">
+    <li class="experience-item">
+      <img class="experience-logo" src="{{ '/assets/img/ecnu.png' | relative_url }}" alt="ECNU" width="58" height="58">
+      <div class="experience-details">
+        <div class="experience-header">
+          <h3><a href="https://www.ecnu.edu.cn/">{% if is_zh %}华东师范大学{% else %}East China Normal University{% endif %}</a></h3>
+          <span class="experience-date">2023.08 – {% if is_zh %}至今{% else %}Present{% endif %}</span>
+        </div>
+        <p class="experience-role">{% if is_zh %}数据科学与工程学院，博士研究生{% else %}Ph.D. student, School of Data Science and Engineering{% endif %}</p>
+        <p class="experience-mentor">{% if is_zh %}导师为胡吉林教授和杨彬教授{% else %}Advised by Prof. Jilin Hu and Prof. Bin Yang{% endif %}</p>
+      </div>
+    </li>
+    <li class="experience-item">
+      <img class="experience-logo hnu" src="{{ '/assets/img/hnu.svg' | relative_url }}" alt="HNU" width="58" height="58">
+      <div class="experience-details">
+        <div class="experience-header">
+          <h3><a href="https://www.hainanu.edu.cn/">{% if is_zh %}海南大学{% else %}Hainan University{% endif %}</a></h3>
+          <span class="experience-date">2019.08 – 2023.07</span>
+        </div>
+        <p class="experience-role">{% if is_zh %}软件工程，学士{% else %}B.S. in Software Engineering{% endif %}</p>
+        <p class="experience-mentor">{% if is_zh %}导师为 Qingchen Zhang 教授{% else %}Advised by Prof. Qingchen Zhang{% endif %}</p>
+      </div>
+    </li>
+  </ol>
+</section>

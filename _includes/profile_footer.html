@@ -1,0 +1,43 @@
+<dialog id="figure-view" aria-label="{% if is_zh %}查看论文图片{% else %}Paper figure{% endif %}">
+  <img alt="">
+  <button type="button" aria-label="{% if is_zh %}关闭{% else %}Close{% endif %}">×</button>
+</dialog>
+<dialog id="cv-view" aria-label="CV">
+  <header><a href="{{ site.cv_link | remove_first: './' | relative_url }}" download>{% if is_zh %}下载简历{% else %}Download PDF{% endif %} ↓</a>
+    <button type="button" aria-label="{% if is_zh %}关闭{% else %}Close{% endif %}">×</button>
+  </header>
+  <iframe title="CV"></iframe>
+</dialog>
+{% if site.wechat %}
+<dialog id="wechat-view" aria-labelledby="wechat-heading" aria-describedby="wechat-help">
+  <form method="dialog">
+    <button class="wechat-close" aria-label="{% if is_zh %}关闭{% else %}Close{% endif %}">{% include icon.html name="close" %}</button>
+  </form>
+  <h2 id="wechat-heading">{% include icon.html name="wechat" %}{% if is_zh %}添加微信{% else %}Add me on WeChat{% endif %}</h2>
+  <p id="wechat-help">{% if is_zh %}在微信「添加朋友」中搜索此微信号。{% else %}In WeChat, choose “Add Contacts” and search for this ID.{% endif %}</p>
+  <div class="wechat-id">
+    <input id="wechat-id" readonly value="{{ site.wechat | escape }}" aria-label="{% if is_zh %}微信号{% else %}WeChat ID{% endif %}">
+    <button id="wechat-copy" type="button">{% include icon.html name="copy" %}<span aria-live="polite">{% if is_zh %}复制{% else %}Copy{% endif %}</span></button>
+  </div>
+  <a href="weixin://">{% if is_zh %}打开微信{% else %}Open WeChat{% endif %} ↗</a>
+</dialog>
+{% endif %}
+<div id="toast" role="status" aria-atomic="true"></div>
+<footer class="mountain-footer">
+  <div class="mountain-stage">
+    <img class="mountain-img" id="landscape" src="{{ '/assets/glass/images/background-1440.webp' | relative_url }}" alt="" loading="lazy">
+    <div class="mountain-content">
+      <h2>{% if is_zh %}继续探索{% else %}Keep Exploring{% endif %}</h2>
+      <p class="mountain-sub">{% if is_zh %}欢迎交流时间序列研究与开源项目。{% else %}Let’s talk about time series research and open-source projects.{% endif %}</p>
+      <div class="mountain-actions">
+        <a href="mailto:{{ site.email }}" class="mountain-cta">{% include icon.html name="mail" %}{% if is_zh %}联系我{% else %}Get in Touch{% endif %}</a>
+        <a href="{{ site.github_link }}" class="mountain-cta">{% include icon.html name="github" %}GitHub</a>
+      </div>
+      <p class="mountain-footnote">
+        <span>{{ site.title }} | {{ site.name_zh }}</span>
+        <span class="mountain-updated">{% if is_zh %}更新于 {{ site.time | date: "%Y 年 %m 月 %d 日" }}{% else %}Last updated {{ site.time | date: "%B %d, %Y" }}{% endif %}</span>
+      </p>
+    </div>
+  </div>
+</footer>
+<button type="button" id="backToTop" aria-label="{% if is_zh %}回到顶部{% else %}Back to top{% endif %}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m6 15 6-6 6 6"/></svg></button>

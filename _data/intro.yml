@@ -1,0 +1,32 @@
+- title: [Xiangfei Qiu, 邱翔飞]
+  scene: dawn
+  seconds: 8
+  rows:
+    - [Doctoral studies, 博士研究, "I study time series at the School of Data Science and Engineering, East China Normal University.", 我在华东师范大学数据科学与工程学院攻读博士学位，研究时间序列分析。]
+    - [Advisors, 导师, "I work with Prof. Jilin Hu and Prof. Bin Yang in the Decision Intelligence Lab.", 我在决策智能实验室学习，导师是胡吉林教授和杨彬教授。]
+- title: [Research questions, 我的研究]
+  scene: hospital
+  seconds: 20
+  rows:
+    - [Forecasting, 时间序列预测, "How can we predict many related signals when they are recorded at irregular intervals?", 面对多条相互关联、采样间隔不规则的序列，如何预测未来的变化？]
+    - [Foundation models, 基础模型, "How well does a model trained on one set of time series transfer to a new domain?", 在一组时间序列上训练的模型，换到新的领域还能表现好吗？]
+    - [Benchmarks, 评测基准, "How can we compare forecasting methods fairly across different datasets?", 面对来自不同领域的数据，怎样公平比较各种预测方法？]
+- title: [Selected work, 代表工作]
+  scene: life
+  seconds: 10
+  rows:
+    - [TFB, TFB, A benchmark for comparing time series forecasting methods., 面向时间序列预测方法的综合评测基准。]
+    - [DUET, DUET, Dual clustering for multivariate time series forecasting., 用双重聚类建模多变量时间序列。]
+    - [TAB, TAB, A unified benchmark for time series anomaly detection., 面向时间序列异常检测的统一评测基准。]
+- title: [Recent news, 近期动态]
+  scene: galaxies
+  seconds: 7
+  rows:
+    - [AAAI 2027 · SIGKDD 2027, AAAI 2027 · SIGKDD 2027, Four of our papers were accepted to AAAI and one to SIGKDD., 我们有 4 篇论文被 AAAI 接收，1 篇论文被 SIGKDD 接收。]
+    - [December 2026, 2026 年 12 月, I received the President Scholarship from East China Normal University., 我获得了华东师范大学校长奖学金。]
+- title: [Get in touch, 交流与合作]
+  scene: horizon
+  seconds: 7
+  rows:
+    - [Time series in practice, 时间序列的实际应用, "I am interested in forecasting problems in finance, industry, and environmental science.", 我关注金融、工业和环境领域中的实际预测问题。]
+    - [Contact, 联系方式, "You can reach me at xfqiu@stu.ecnu.edu.cn.", 欢迎通过邮件与我交流时间序列研究和开源项目。]

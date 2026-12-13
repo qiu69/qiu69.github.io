@@ -372,7 +372,7 @@ others:
     pdf: https://arxiv.org/pdf/2602.14681
     code: https://github.com/decisionintelligence/ST-EVO
     image: ./assets/img/ST-EVO.png
-    notes: EMNLP, CCF B, Core A*, Accepted (Main)
+    notes: EMNLP, CCF B, Core A*, Accepted
 
   - title: "Differentiable Mixture-of-Agents Incentivizes Swarm Intelligence of Large Language Models"
     authors: Xingjian Wu, Junkai Lu, Siyu Yan, <strong>Xiangfei Qiu</strong>, Jilin Hu, Chenjuan Guo, Bin Yang#

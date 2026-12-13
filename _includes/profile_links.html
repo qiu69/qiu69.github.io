@@ -1,0 +1,15 @@
+{% assign profile_links = site.data.profile_links %}
+{% assign xiaohongshu_url = profile_links.xiaohongshu | default: site["xiaohongshu"] %}
+<nav class="profile-links" aria-label="{% if is_zh %}联系方式与个人主页{% else %}Contact and profiles{% endif %}">
+  <a href="mailto:{{ site.email | escape }}" title="{{ site.email | escape }}">{% include icon.html name="mail" %}<span>{% if is_zh %}发邮件{% else %}Email{% endif %}</span></a>
+  <a id="cv-link" href="{{ site.cv_link | remove_first: './' | relative_url }}" aria-haspopup="dialog" aria-controls="cv-view">{% include icon.html name="cv" %}<span>{% if is_zh %}简历{% else %}CV{% endif %}</span></a>
+  {% if site.wechat %}
+  <button type="button" id="wechat-link" aria-haspopup="dialog" aria-controls="wechat-view">{% include icon.html name="wechat" %}<span>{% if is_zh %}微信{% else %}WeChat{% endif %}</span></button>
+  {% endif %}
+  <a href="{{ site.google_scholar }}" aria-label="Google Scholar">{% include icon.html name="googlescholar" %}<span>Scholar</span></a>
+  <a href="{{ profile_links.dblp | default: site.dblp }}">{% include icon.html name="dblp" %}<span>DBLP</span></a>
+  <a class="orcid" href="{{ site.ORCID }}">{% include icon.html name="orcid" %}<span>ORCID</span></a>
+  <a href="{{ site.github_link }}">{% include icon.html name="github" %}<span>GitHub</span></a>
+  <a href="{{ site.linkedin }}">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a>
+  <a class="rednote" href="{{ xiaohongshu_url }}">{% include icon.html name="xiaohongshu" %}<span>{% if is_zh %}小红书{% else %}RedNote{% endif %}</span></a>
+</nav>

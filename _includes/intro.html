@@ -1,0 +1,36 @@
+  <dialog id="intro-story" lang="zh-CN" aria-label="认识邱翔飞">
+    <div class="intro-sky" aria-hidden="true"><canvas id="intro-flock"></canvas></div>
+    <header>
+      <div class="intro-track" aria-hidden="true"></div>
+      <div class="intro-lang" role="group" aria-label="介绍语言 / Language">
+        <button type="button" data-lang="zh-CN" lang="zh-CN" aria-label="中文" aria-pressed="true">中</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" data-action="close" autofocus><b>跳过</b> <span aria-hidden="true">×</span></button>
+    </header>
+    <div class="intro-scenes" aria-live="polite" aria-atomic="true">
+      {% for slide in site.data.intro %}
+      <section class="work-scene" data-backdrop="{{ slide.scene }}" data-seconds="{{ slide.seconds }}"{% unless forloop.first %} hidden{% endunless %}>
+        {% if forloop.first %}<img src="{{ site.avatar | remove_first: './' | relative_url }}" alt="" width="88" height="88">{% endif %}
+        <h2 data-en="{{ slide.title[0] | escape }}">{{ slide.title[1] }}</h2>
+        <ul class="intro-work">
+          {% for row in slide.rows %}
+          <li>
+            <h3 data-en="{{ row[0] | escape }}">{{ row[1] }}</h3>
+            <p data-en="{{ row[2] | escape }}">{{ row[3] }}</p>
+          </li>
+          {% endfor %}
+        </ul>
+        {% if forloop.last %}<a class="intro-contact" href="mailto:{{ site.email }}"><span data-en="Send an email">邮件联系</span> ↗</a>{% endif %}
+      </section>
+      {% endfor %}
+    </div>
+    <div class="intro-bottom">
+      <div class="intro-algorithm"><span lang="en">Powered by</span> <a target="_blank" rel="noopener noreferrer"></a></div>
+    <div class="intro-controls">
+      <button type="button" data-action="prev" aria-label="Previous slide">←</button>
+      <button type="button" data-action="pause">Pause</button>
+      <button type="button" data-action="next" aria-label="Next slide">→</button>
+    </div>
+    </div>
+  </dialog>

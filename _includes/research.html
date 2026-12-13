@@ -1,0 +1,24 @@
+{% assign tag_lang = page.lang | split: '-' | first %}
+{% assign tag_labels = site.data.publication_tags[tag_lang] %}
+<section class="reading-section" id="research-heading">
+  <div class="section-line">
+    <h2>{% if is_zh %}论文发表{% else %}Publications{% endif %}</h2>
+    <a href="{{ site.google_scholar }}">{% include icon.html name="services" %} Google Scholar ↗</a>
+  </div>
+  <div class="publication-tag-board" hidden>
+    <div class="filter-description">
+      {% if is_zh %}「任一」匹配至少一个所选主题，「全部」匹配所有所选主题。选定年份后，只显示这些年份的论文。{% else %}“Any” matches at least one selected topic. “All” requires every selected topic. Both limit results to the selected years.{% endif %}
+    </div>
+    <div class="filter-mode" role="group" aria-labelledby="match-label">
+      <strong id="match-label">{% if is_zh %}组合方式{% else %}Match{% endif %}</strong>
+    </div>
+    <strong id="topic-label">{% if is_zh %}按主题筛选{% else %}Filter by topic{% endif %}</strong>
+    <div class="filter-topics" data-labels="{{ tag_labels | jsonify | escape }}" role="group" aria-labelledby="topic-label"></div>
+    <strong id="year-label">{% if is_zh %}按年份筛选{% else %}Filter by year{% endif %}</strong>
+    <div class="filter-years" role="group" aria-labelledby="year-label"></div>
+    <div class="result-count" role="status"></div>
+  </div>
+  {% include publications_all.html lang=page.lang %}
+  <button type="button" id="publicationToggle" hidden></button>
+  <p class="author-key">{% if is_zh %}* 表示共同一作，# 表示通讯作者{% else %}* Equal contribution, # Corresponding author{% endif %}</p>
+</section>

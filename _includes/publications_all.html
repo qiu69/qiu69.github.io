@@ -5,8 +5,7 @@
 
 {% assign collections = "benchmark|forecast|anomaly|others" | split: "|" %}
 
-<div class="publications">
-<ol class="bibliography" role="region" aria-label="{% if is_zh %}筛选后的论文{% else %}Filtered publications{% endif %}" tabindex="0">
+<table class="publications-table" id="publications"><tbody>
 {% for collection in collections %}
   {% assign entries = site.data.publications[collection] %}
   {% for link in entries %}
@@ -85,5 +84,4 @@
     {% endfor %}
   {% endfor %}
 {% endfor %}
-</ol>
-</div>
+</tbody></table>

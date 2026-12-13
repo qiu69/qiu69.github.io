@@ -1,0 +1,42 @@
+ecnu:
+  name: East China Normal University
+  image: ecnu.png
+neurips:
+  name: NeurIPS
+  image: awards/neurips.svg
+  source: https://neurips.cc/static/core/img/neurips-navbar-logo.svg
+icml:
+  name: ICML
+  image: awards/icml.svg
+  source: https://icml.cc/static/core/img/ICML-logo.svg
+ijcai:
+  name: IJCAI
+  image: awards/ijcai.svg
+  source: https://ijcai.org/wp-content/themes/ijcai/assets/img/favicon.svg?v=2
+cast:
+  name: 中国科学技术协会 · CAST
+  image: awards/cast.png
+  source: https://www.cast.org.cn/cms_files/webzgkxjsxh/pubtplobject/defaultSet/fe6a76c44580455eaeee91e0b6224e17/images/favicon.png
+scholarship:
+  name: 国家奖学金 · National Scholarship
+  image: awards/scholarship.svg
+sigkdd:
+  name: ACM SIGKDD
+  image: awards/sigkdd.png
+  source: https://www.kdd.org/apple-touch-icon.png
+ccf:
+  name: 中国计算机学会 · CCF
+  image: awards/ccf.png
+  source: https://conf.ccf.org.cn/conf/ccf/imgindex/logopc.png
+vldb:
+  name: VLDB 2024
+  image: awards/vldb.png
+  source: https://www.vldb.org/2024/img/favicon.png
+gplt:
+  name: 团体程序设计天梯赛 · GPLT
+  image: awards/gplt.png
+  source: https://static.pintia.cn/gplt/icons/apple-touch-icon.png
+ciscn:
+  name: 全国大学生信息安全竞赛 · CISCN
+  image: awards/ciscn.ico
+  source: https://www.ciscn.cn/favicon.ico

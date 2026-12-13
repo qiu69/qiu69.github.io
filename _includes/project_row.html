@@ -1,0 +1,10 @@
+{% assign repo_name = include.repo %}
+{% assign stars = site.data.project_stars[repo_name] %}
+<li data-stars="{{ stars | default: 0 }}">
+  <a href="{% if repo_name == 'OpenTS' %}https://decisionintelligence.github.io/OpenTS/{% elsif repo_name == 'EasyTime' %}https://arxiv.org/pdf/2412.17603{% else %}https://github.com/decisionintelligence/{{ repo_name }}{% endif %}" target="_blank" rel="noopener">
+    <span>{{ repo_name }}</span>
+    <small><img src="{{ '/assets/img/decisionintelligence.png' | relative_url }}" loading="lazy" alt="">DecisionIntelligence</small>
+    <span class="stars" title="GitHub · 2026-12-13">{% if stars %}{% include icon.html name="star" %} {{ stars }}{% else %}GitHub{% endif %}</span>
+    <span class="external">↗</span>
+  </a>
+</li>

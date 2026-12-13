@@ -37,112 +37,63 @@
 {% capture tag_ids %}{% if is_first_or_cofirst %}first-author|{% endif %}{% if collection == "benchmark" %}benchmark|{% elsif collection == "forecast" %}forecasting|{% elsif collection == "anomaly" %}anomaly-detection|{% elsif collection == "others" %}others|{% endif %}{% if link.notes and link.notes contains "CCF A" %}ccf-a|{% endif %}{% if link.conference_short == "arXiv" %}preprint|{% endif %}{% if note_suffix == "Spotlight" %}spotlight|{% endif %}{% if note_suffix == "Oral" %}oral|{% endif %}{% if note_suffix == "Best Paper Award Nomination" %}best-paper|{% endif %}{% if note_suffix == "PaperDigest Most Influential Paper" %}most-influential-paper|{% endif %}{% endcapture %}
 {% assign tag_ids = tag_ids | split: "|" %}
 
-{% capture tag_chips %}
-{% for tag_id in tag_ids %}
-  {% assign tag_id = tag_id | strip %}
-  {% if tag_id != "" %}
-    {% assign tag_label = "" %}
-    {% case tag_id %}
-      {% when "first-author" %}
-        {% assign tag_label = "第一/共同一作" %}
-        {% unless is_zh %}{% assign tag_label = "First/Co-First Author" %}{% endunless %}
-      {% when "benchmark" %}
-        {% assign tag_label = "基准评测" %}
-        {% unless is_zh %}{% assign tag_label = "Benchmark" %}{% endunless %}
-      {% when "forecasting" %}
-        {% assign tag_label = "时间序列预测" %}
-        {% unless is_zh %}{% assign tag_label = "Forecasting" %}{% endunless %}
-      {% when "anomaly-detection" %}
-        {% assign tag_label = "异常检测" %}
-        {% unless is_zh %}{% assign tag_label = "Anomaly Detection" %}{% endunless %}
-      {% when "others" %}
-        {% assign tag_label = "其他" %}
-        {% unless is_zh %}{% assign tag_label = "Others" %}{% endunless %}
-      {% when "ccf-a" %}
-        {% assign tag_label = "CCF-A" %}
-      {% when "preprint" %}
-        {% assign tag_label = "预印本" %}
-        {% unless is_zh %}{% assign tag_label = "Preprint" %}{% endunless %}
-      {% when "spotlight" %}
-        {% assign tag_label = "Spotlight" %}
-      {% when "oral" %}
-        {% assign tag_label = "Oral" %}
-      {% when "best-paper" %}
-        {% assign tag_label = "最佳论文提名" %}
-        {% unless is_zh %}{% assign tag_label = "Best Paper Nomination" %}{% endunless %}
-      {% when "most-influential-paper" %}
-        {% assign tag_label = "最具影响力论文" %}
-        {% unless is_zh %}{% assign tag_label = "Most Influential Paper" %}{% endunless %}
-    {% endcase %}
-    {% if tag_label != "" %}
-      <button type="button" class="pub-chip" data-tag-id="{{ tag_id }}">{{ tag_label }}</button>
-    {% endif %}
-  {% endif %}
-{% endfor %}
-{% endcapture %}
-{% assign tag_chips = tag_chips | strip %}
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr" style="position: relative; padding-right: 15px; padding-left: 15px;">
+{% assign year = link.conference | split: " " | last | remove: "." %}
+{% assign paper_id = link.image | split: "/" | last | split: "." | first %}
+{% assign summary = site.data.paper_summaries[paper_id] %}
+{% assign avatar = site.avatar | remove_first: './' | relative_url %}
+{% capture author_start %}<strong class="profile-author"><img src="{{ avatar }}" alt="">Xiangfei Qiu{% endcapture %}
+<tr data-tags="{{ tag_ids | join: ' ' | strip }}" data-year="{{ year }}"{% if is_first_or_cofirst %} class="publication-featured"{% endif %}>
+  <td class="paper-media">
     {% if link.image %}
-    <img src="{{ link.image | remove_first: './' | relative_url }}" class="teaser img-fluid z-depth-1" alt="{{ link.title }}">
+    <button type="button" class="zoom-figure" aria-haspopup="dialog">
+      <img loading="lazy" src="{{ link.image | remove_first: './' | relative_url }}" alt="{{ link.title | escape }}">
+      <span aria-hidden="true">⤢</span>
+    </button>
     {% endif %}
-    {% if link.conference_short %}
-    <abbr class="badge">{{ link.conference_short }}</abbr>
-    {% endif %}
-  </div>
-  <div class="col-sm-9" style="position: relative; padding-right: 15px; padding-left: 20px;">
-    <div class="title">
-      {% if link.pdf %}
-      <a href="{{ link.pdf }}">{{ link.title }}</a>
-      {% else %}
-      {{ link.title }}
-      {% endif %}
+    <span class="venue-badge" title="{{ link.conference | escape }} {{ link.notes | escape }}">{{ link.conference_short }}<span>{{ year }}</span></span>
+  </td>
+  <td>
+    {% if link.pdf %}<a href="{{ link.pdf }}" class="paper-title">{% endif %}<papertitle>{{ link.title | escape }}</papertitle>{% if link.pdf %}</a>{% endif %}
+    <div class="publication-authors-shell">
+      <div class="publication-authors">{{ link.authors | replace: '<strong>Xiangfei Qiu', author_start }}</div>
+      <button class="publication-authors-toggle" type="button" aria-label="{% if is_zh %}完整作者列表{% else %}Full author list{% endif %}" aria-expanded="false">▶</button>
     </div>
-    <div class="author">{{ link.authors }}</div>
-    <div class="periodical"><em>{{ link.conference }}</em></div>
-    {% if tag_chips != "" %}
-    <div class="pub-tags">{{ tag_chips }}</div>
-    {% endif %}
-    <div class="links">
-      {% if link.pdf %}
-      <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-      {% endif %}
-      {% if link.code %}
-      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
-      {% endif %}
-      {% if link.page %}
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">{{ label_project_page }}</a>
-      {% endif %}
-      {% if link.bibtex %}
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTeX</a>
-      {% endif %}
-      {% if link.poster %}
-      <a href="{{ link.poster }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">{{ label_poster }}</a>
-      {% endif %}
-      {% if link.slides %}
-      <a href="{{ link.slides }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">{{ label_slides }}</a>
-      {% endif %}
-      {% if link.blog %}
-      <a href="{{ link.blog }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">{{ label_blog }}</a>
-      {% endif %}
-      {% if link.video %}
-      <a href="{{ link.video }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">{{ label_video }}</a>
-      {% endif %}
-      {% if link.dataset %}
-      <a href="{{ link.dataset }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">{{ label_dataset }}</a>
-      {% endif %}
-      {% if link.model %}
-      <a href="{{ link.model }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">{{ label_model }}</a>
-      {% endif %}
-      {% if link.notes %}
-      <strong><i style="color:#e74d3c">{{ link.notes }}</i></strong>
-      {% endif %}
-      {% if link.others %}
-      {{ link.others }}
-      {% endif %}
+    <div class="resources">
+      {% assign resources = 'code|pdf|page|bibtex|poster|slides|blog|video|dataset|model' | split: '|' %}
+      {% for resource in resources %}
+        {% if link[resource] %}
+        <a class="resource-link" href="{{ link[resource] }}" target="_blank" rel="noopener">
+          {%- capture resource_icon %}{% include icon.html name=resource %}{% endcapture %}{{ resource_icon | strip }}
+          {%- case resource -%}
+            {% when 'code' %}{% if is_zh %}代码{% else %}Code{% endif %}
+            {% when 'pdf' %}{% if is_zh %}论文{% else %}Paper{% endif %}
+            {% when 'page' %}{{ label_project_page }}
+            {% when 'bibtex' %}BibTeX
+            {% when 'poster' %}{{ label_poster }}
+            {% when 'slides' %}{{ label_slides }}
+            {% when 'blog' %}{{ label_blog }}
+            {% when 'video' %}{{ label_video }}
+            {% when 'dataset' %}{{ label_dataset }}
+            {% when 'model' %}{{ label_model }}
+          {%- endcase -%}
+        </a>
+        {% endif %}
+      {% endfor %}
     </div>
-  </div>
-</div>
-</li>
+    {% if summary %}<p>{% if is_zh %}{{ summary[1] }}{% else %}{{ summary[0] }}{% endif %}</p>{% endif %}
+    <div class="pub-tags">
+      {% for tag_id in tag_ids %}
+        {% assign label = tag_labels[tag_id] %}
+        {% if tag_id == 'spotlight' or tag_id == 'oral' %}
+          {% assign label = link.notes | split: 'Accepted (' | last | remove: ')' %}
+        {% elsif tag_id == 'most-influential-paper' %}
+          {% assign label = label | prepend: 'PaperDigest ' %}
+        {% elsif tag_id == 'best-paper' and is_zh == false %}
+          {% assign label = note_suffix %}
+        {% endif %}
+        <button type="button" class="pub-chip" data-tag-id="{{ tag_id }}">{{ label }}</button>
+      {% endfor %}
+    </div>
+    {{ link.others }}
+  </td>
+</tr>

@@ -1,0 +1,293 @@
+/* Bilingual content and blue accents for Xiangfei Qiu. */
+:root {
+  --site-font: Outfit, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --link: #0952a0;
+  --accent: #165695;
+  --ink: #141f32;
+  --secondary: #444f60;
+  --highlight: #eef6ff;
+  --line: #213e671a;
+  --accent-rgb: 32,91,158;
+}
+html[data-theme="dark"] {
+  --page: #0e1623;
+  --surface: #172436;
+  --ink: #f2f7ff;
+  --secondary: #bccadd;
+  --highlight: #203954;
+  --glass: #152b426e;
+  --link: #96c9ff;
+}
+a { color: var(--link); text-decoration: none; }
+button { cursor: pointer; border: none; padding: 0; color: inherit; font: inherit; background: transparent; }
+[hidden] { display: none !important; }
+.icon { width: 1em; height: 1em; vertical-align: -.16em; }
+.glass-header { display: grid; grid-template-columns: 1fr auto 1fr; }
+.nav-tools { justify-self: end; display: flex; align-items: center; gap: 12px; }
+.lang-switch { font-size: 13px; font-weight: 500; }
+.reading-progress { background: var(--accent); }
+.glass-nav-indicator { background: linear-gradient(145deg,#eaf4ff,#daeaff88); }
+body .glass-nav a[aria-current] { color: var(--link); }
+.portrait-frame > img {
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.profile-links {
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  justify-content: space-between;
+  padding: 6px 12px;
+}
+.profile-links :is(a, button) {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 42px;
+  color: var(--secondary);
+  font: 500 12px/1.3 var(--site-font);
+  text-decoration: none;
+  border-radius: 8px;
+  padding-inline: 2px;
+  margin-inline: -2px;
+  transition: color .18s, background .18s;
+}
+.profile-links .icon { width: 16px; height: 16px; color: var(--link); flex: none; }
+.profile-links .rednote .icon { transform: scale(1.25); }
+.profile-links :is(a, button):is(:hover, :focus-visible) {
+  background: var(--highlight);
+  color: var(--link);
+}
+@media (min-width: 701px) and (max-width: 790px) {
+  .profile-links { padding-inline: 8px; }
+  .profile-links :is(a, button) { gap: 4px; font-size: 11px; }
+}
+@media (max-width: 700px) {
+  #about aside {
+    max-width: none;
+    margin-bottom: 12px;
+  }
+  .portrait-frame > img { width: clamp(88px, 24vw, 108px); }
+  .profile-links {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+    padding: 0;
+    margin-top: 16px;
+  }
+  .profile-links :is(a, button) {
+    min-height: 44px;
+    box-sizing: border-box;
+    margin: 0;
+    gap: 6px;
+    padding-inline: clamp(6px, 4vw, 24px) 2px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: var(--surface);
+    box-shadow: 0 2px 4px #1437600a;
+    font-size: clamp(12px, 3.5vw, 14px);
+  }
+  .profile-links .icon { width: 1.2em; height: 1.2em; }
+  .profile-links .orcid { order: 1; }
+  .profile-links #cv-link { order: 2; }
+}
+@media (max-width: 359px) {
+  .profile-links :is(a, button) { padding-left: 7px; gap: 5px; }
+}
+#wechat-view {
+  width: min(350px, calc(100vw - 36px));
+  box-sizing: border-box;
+  padding: 26px 22px 22px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  color: var(--ink);
+  background: var(--surface);
+  box-shadow: 0 24px 80px #03133133;
+  font: 14px/1.5 var(--site-font);
+  text-align: center;
+}
+#wechat-view::backdrop { background: #0d1e404d; backdrop-filter: blur(4px); }
+.wechat-close { position: absolute; top: 7px; right: 7px; display: grid; place-items: center; width: 36px; height: 36px; font-size: 19px; border-radius: 50%; }
+.wechat-close:hover { background: var(--highlight); }
+#wechat-heading { display: grid; justify-items: center; gap: 8px; margin: 0; font: 600 21px/1.3 var(--site-font); }
+#wechat-heading svg { color: #07b85c; height: 42px; width: 42px; }
+#wechat-help { color: var(--secondary); margin: 10px 0 16px; }
+.wechat-id { display: flex; padding: 6px; border-radius: 13px; background: var(--highlight); margin-bottom: 16px; }
+#wechat-id { font: 500 16px/1.4 ui-monospace, monospace; background: transparent; color: var(--ink); border: none; min-width: 0; flex: 1; padding: 0 8px; }
+#wechat-copy { display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 9px; padding: 8px 11px; background: var(--link); color: var(--page); font-weight: 500; }
+#wechat-view a { font-weight: 500; color: var(--link); }
+#astronaut-btn svg { width: 15px; height: 15px; }
+.biography .profile-metric img { height: 18px; margin-left: 5px; vertical-align: -.22em; border-radius: 4px; }
+[data-theme="dark"] .biography p > img { background: white; border-radius: 50%; }
+html:lang(zh) .biography h1, html:lang(zh) #academic-content h2 { letter-spacing: .015em; }
+html:lang(zh) #astronaut-btn { letter-spacing: -.02em; }
+#academic-content .news-entry { line-height: 1.65; }
+.news-entry strong { color: var(--ink); font-weight: 550; }
+#news-archive button svg { width: 18px; height: 18px; }
+#academic-content #publications { border-collapse: collapse; scroll-margin-top: 170px; }
+#publications td { line-height: 1.55; }
+#publications td p { margin: 6px 0 0; color: var(--secondary); }
+#publications .resources { display: flex; flex-wrap: wrap; gap: 0 6px; }
+.resources a + a::before { content: "/"; margin-right: 6px; color: var(--muted); display: inline-block; }
+#publications .venue-badge {
+  display: block;
+  width: fit-content;
+  margin: 8px auto 0;
+  padding: 3px 10px;
+  border-radius: 6px;
+  color: var(--link);
+  background: var(--highlight);
+  font: 600 13px/1.4 var(--site-font);
+}
+.venue-badge span { margin-left: .23em; font-variant-numeric: tabular-nums; }
+.pub-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+.pub-chip, .pub-tags > span {
+  padding: 3px 9px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  color: var(--secondary);
+  background: var(--line);
+  font: 500 12px/1.45 var(--site-font);
+}
+.pub-chip[aria-pressed="true"] { background: var(--highlight); color: var(--link); border-color: color-mix(in srgb, var(--link) 20%, transparent); }
+.pub-chip:is(:hover, :focus-visible) { color: var(--link); border-color: currentColor; }
+summary { cursor: pointer; color: var(--link); }
+.publication-tag-board {
+  scroll-margin-top: 90px;
+  --selected: #1559cb;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 13px 20px;
+  margin: 22px 0 6px;
+  padding: 22px 24px;
+  border-radius: 12px;
+  background: #f7f8fa;
+  font-size: 14px;
+  color: var(--secondary);
+}
+[data-theme="dark"] .publication-tag-board { background: var(--surface); --selected: #96c9ff; }
+.publication-tag-board strong { color: var(--ink); font-weight: 600; }
+.publication-tag-board > strong { padding-top: 4px; }
+.filter-description, .filter-mode, .result-count { grid-column: 1 / -1; }
+.publication-tag-board [role="group"] { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.publication-tag-board button {
+  display: inline-flex; align-items: center; gap: 7px; line-height: 1.4;
+  border: 1px solid var(--line); border-radius: 18px;
+  padding: 6px 10px; font-size: 13px; font-weight: 500;
+  color: var(--secondary); background: #eceef2;
+}
+[data-theme="dark"] .publication-tag-board button:not([aria-pressed="true"]) { background: #283343; }
+.publication-tag-board button:hover { border-color: var(--selected); }
+.publication-tag-board button[aria-pressed="true"] {
+  color: var(--page); border-color: var(--selected); background: var(--selected);
+}
+.publication-tag-board .tag-count { opacity: .85; font-variant-numeric: tabular-nums; }
+#academic-content .author-key { color: var(--secondary); font-size: 14px; margin-top: 15px; }
+@media(max-width:700px) {
+  .publication-tag-board { grid-template-columns: minmax(0, 1fr); gap: 9px; padding: 14px; margin-top: 16px; font-size: 13px; }
+  .publication-tag-board [role="group"] { gap: 6px; }
+  .publication-tag-board button { padding: 6px 8px; font-size: 12px; }
+}
+#publicationToggle { display: block; }
+/* Projects and academic service */
+@font-face {
+  font-family: "Crimson Pro";
+  src: url("../glass/fonts/crimson-pro-latin.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+#academic-content :is(#projects, #service) {
+  color: var(--secondary);
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+#academic-content #service { --link: #1559cb; }
+#academic-content #projects { --link: #066c9e; color: #595959; }
+html[data-theme="dark"] #academic-content :is(#projects, #service) {
+  --link: #96c9ff;
+  color: var(--secondary);
+}
+#academic-content :is(#projects, #service) a[href]:not(:hover, :focus-visible) { text-decoration: none; }
+#projects ul {
+  list-style: disc;
+  margin: 16px 0 0;
+  padding-left: 1.35em;
+  font: 500 16px/1.55 "Crimson Pro", Georgia, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", serif;
+}
+#projects li a { font: inherit; }
+#projects .tfb-stars { white-space: nowrap; }
+#projects .tfb-stars img { vertical-align: baseline; height: 20px; }
+#service { border-top: 1px solid var(--line); padding-top: 36px; font-size: 15px; }
+#service h3 { margin: 1.5em 0 .65em; font-size: 17px; font-weight: 650; color: var(--ink); }
+#service ul { margin: 0; padding-left: 1.1em; list-style: disc; }
+#service li { padding-left: 4px; margin: 0 0 11px; }
+#service li::marker { color: var(--link); }
+@media (max-width: 700px) {
+  #academic-content :is(#projects, #service) { margin-bottom: 28px; }
+  #service { padding-top: 28px; }
+}
+#awards li {
+  display: grid;
+  grid-template-columns: 36px 24px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  white-space: normal;
+  width: auto;
+  line-height: 1.6;
+}
+#awards time { line-height: 22px; }
+#awards strong { font-weight: 500; }
+#awards .award-logo { justify-self: center; object-fit: contain; }
+#awards .logo-icml { object-fit: cover; object-position: left; }
+#awards .logo-ccf { width: 24px; }
+#awards .logo-neurips { width: 28px; height: 28px; margin-block: -3px; filter: contrast(1.5) brightness(.8); }
+#awards .logo-sigkdd, #awards .logo-ciscn { border-radius: 50%; }
+#awards .logo-sigkdd { filter: invert(1) hue-rotate(180deg) saturate(2); }
+#awards .logo-vldb { width: 18px; height: 18px; margin-block: 2px; border-radius: 3px; }
+[data-theme="dark"] #awards .logo-icml { background: white; border-radius: 4px; }
+[data-theme="dark"] #awards .logo-ijcai { filter: invert(1); }
+[data-theme="dark"] #awards :is(.logo-ecnu, .logo-cast) { background: white; border-radius: 50%; }
+[data-theme="dark"] #awards .logo-ccf { background: white; border-radius: 50%; height: 18px; margin-block: 2px; }
+[data-theme="dark"] #awards .logo-neurips { filter: brightness(1.85); }
+[data-theme="dark"] #awards .logo-sigkdd { filter: brightness(1.45); mix-blend-mode: screen; }
+@media (max-width: 560px) {
+  #awards li { grid-template-columns: 31px 24px minmax(0, 1fr); gap: 7px; }
+}
+#visitor-map { margin: 32px auto 0; text-align: center; }
+#visitor-map figcaption { margin-bottom: 10px; font-size: 14px; color: var(--secondary); }
+#visitor-map img { display: block; max-width: 100%; height: auto; margin: auto; border-radius: 12px; }
+#toast:not(:empty) { position: fixed; z-index: 200; left: 50%; bottom: 8vh; transform: translateX(-50%); background: var(--ink); color: var(--page); padding: 8px 20px; border-radius: 20px; }
+#cv-view { background: var(--surface); color: var(--ink); width: min(90vw,930px); padding: 0; border: 1px solid var(--line); border-radius: 18px; }
+#cv-view::backdrop { background: #07152c77; backdrop-filter: blur(8px); }
+#cv-view header { display: flex; align-items: center; justify-content: space-between; padding: 6px 16px; }
+#cv-view button { font-size: 25px; width: 40px; }
+#cv-view iframe { display: block; height: 77vh; width: 100%; border: 0; }
+html:has(dialog[open]) { overflow: hidden; }
+@media(max-width:700px) {
+  .glass-header { grid-template-columns: auto minmax(0,1fr) auto; }
+  .nav-tools { gap: 7px; }
+  .glass-nav { justify-content: space-evenly; }
+  body .glass-nav a { padding-inline: 6px; }
+}
+@media(max-width:490px) {
+  .glass-header { grid-template-columns: minmax(0,1fr) auto; gap: 6px; }
+  body .glass-monogram { display: none; }
+  .lang-switch { font-size: 12px; }
+  .glass-nav { padding: 3px; }
+  body .glass-nav a { font-size: clamp(10px,2.9vw,12px); padding: 0 4px; }
+  .glass-nav-indicator { top: 3px; }
+}
+@media(max-width:350px) {
+  .glass-header { left: 4px; right: 4px; gap: 4px; }
+  body .glass-nav a { padding-inline: 3px; }
+  .nav-tools { gap: 4px; }
+  .theme-toggle { width: 32px; height: 32px; }
+}
+
+/* Keep the moving indicator inside the glass rim as the viewport changes. */
+.glass-nav { overflow: clip; }
+.glass-nav a:focus-visible { outline-offset: -2px; }
+@media (max-width: 700px) {
+  .lang-switch { padding-block: 8px; }
+  html:lang(zh) .news-date-badge { white-space: nowrap; }
+}

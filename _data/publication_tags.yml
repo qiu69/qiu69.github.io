@@ -1,0 +1,24 @@
+en:
+  first-author: First/Co-First Author
+  benchmark: Benchmark
+  forecasting: Forecasting
+  anomaly-detection: Anomaly Detection
+  others: Others
+  preprint: Preprint
+  ccf-a: CCF-A
+  spotlight: Spotlight
+  oral: Oral
+  best-paper: Best Paper Nomination
+  most-influential-paper: Most Influential Paper
+zh:
+  first-author: 第一/共同一作
+  benchmark: 基准评测
+  forecasting: 时间序列预测
+  anomaly-detection: 异常检测
+  others: 其他
+  preprint: 预印本
+  ccf-a: CCF-A
+  spotlight: Spotlight
+  oral: Oral
+  best-paper: 最佳论文提名
+  most-influential-paper: 最具影响力论文

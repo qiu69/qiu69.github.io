@@ -1,0 +1,11 @@
+{% assign is_zh = false %}
+{% if page.lang and page.lang contains 'zh' %}
+  {% assign is_zh = true %}
+{% endif %}
+{% assign display_name = page.profile_name | default: site.title %}
+<aside>
+  <div class="portrait-frame">
+    <img src="{{ site.avatar | remove_first: './' | relative_url }}" alt="{{ display_name }}" width="248" height="248">
+  </div>
+  {% include profile_links.html %}
+</aside>

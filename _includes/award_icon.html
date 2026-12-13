@@ -1,0 +1,2 @@
+{%- assign logo = site.data.award_logos[include.id] -%}
+<img class="award-logo logo-{{ include.id }}" src="{{ logo.image | prepend: '/assets/img/' | relative_url }}" width="22" height="22" alt="" title="{{ logo.name | escape }}" loading="lazy">
