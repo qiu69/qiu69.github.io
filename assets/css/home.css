@@ -352,20 +352,25 @@ html:has(dialog[open]) { overflow: hidden; }
 @media(max-width:700px) {
   .glass-header { grid-template-columns: auto minmax(0,1fr) auto; }
   .nav-tools { gap: 7px; }
-  .glass-nav { justify-content: space-evenly; }
-  body .glass-nav a { padding-inline: 6px; }
+  .lang-switch { font-size: 15px; padding-block: 8px; }
+  body .glass-nav a {
+    flex: 1 0 auto;
+    padding-inline: 0;
+    font-size: 15px;
+  }
 }
 @media(max-width:490px) {
   .glass-header { grid-template-columns: minmax(0,1fr) auto; gap: 6px; }
   body .glass-monogram { display: none; }
-  .lang-switch { font-size: 12px; }
   .glass-nav { padding: 3px; }
-  body .glass-nav a { font-size: clamp(10px,2.9vw,12px); padding: 0 4px; }
+  html:lang(en) .glass-nav a {
+    font-size: clamp(12px, 3.55vw, 15px);
+    letter-spacing: -.02em;
+  }
   .glass-nav-indicator { top: 3px; }
 }
 @media(max-width:350px) {
   .glass-header { left: 4px; right: 4px; gap: 4px; }
-  body .glass-nav a { padding-inline: 3px; }
   .nav-tools { gap: 4px; }
   .theme-toggle { width: 32px; height: 32px; }
 }
@@ -374,6 +379,5 @@ html:has(dialog[open]) { overflow: hidden; }
 .glass-nav { overflow: clip; }
 .glass-nav a:focus-visible { outline-offset: -2px; }
 @media (max-width: 700px) {
-  .lang-switch { padding-block: 8px; }
   html:lang(zh) .news-date-badge { white-space: nowrap; }
 }
