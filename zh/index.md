@@ -12,12 +12,11 @@ profile_affiliation: 华东师范大学
 {% include profile.html %}
 
 <div class="biography" markdown="1">
-<div class="profile-names">
-  <h1 id="profile-name">{{ page.profile_name | default: site.title }}</h1>
-  <button type="button" id="astronaut-btn" title="{% if is_zh %}复制简介{% else %}Copy biography{% endif %}">{% if is_zh %}{{ site.title }}{% else %}{{ site.name_zh }}{% endif %} {% include icon.html name="copy" %}</button>
-</div>
+<h2 class="about-heading">关于我</h2>
 
 我目前是 <img src="{{ '/assets/img/ecnu.png' | relative_url }}" alt=""> [华东师范大学](https://www.ecnu.edu.cn/) [数据科学与工程学院](https://dase.ecnu.edu.cn/) 的博士研究生（2023 年秋季入学），隶属于 [决策智能实验室](https://decisionintelligence.github.io/index)，导师为 [胡吉林教授](https://hujilin1229.github.io/) 和 [杨彬教授](https://binyangdk.github.io/)。同时，我也与 [Christian S. Jensen 教授](https://csj.cs.aau.dk/) 保持密切合作。
+
+<h3 class="research-topics-heading">研究方向</h3>
 
 我的研究兴趣主要集中在时间序列分析与深度学习。目前重点关注时间序列基础模型与时间序列评测基准，同时也持续推进面向真实应用场景的研究工作。
 

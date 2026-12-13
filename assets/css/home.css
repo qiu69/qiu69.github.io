@@ -29,6 +29,8 @@ button { cursor: pointer; border: none; padding: 0; color: inherit; font: inheri
 .glass-nav-indicator { background: linear-gradient(145deg,#eaf4ff,#daeaff88); }
 body .glass-nav a[aria-current] { color: var(--link); }
 .portrait-frame > img {
+  width: 90%;
+  margin-inline: auto;
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
@@ -63,36 +65,90 @@ body .glass-nav a[aria-current] { color: var(--link); }
   .profile-links { padding-inline: 8px; }
   .profile-links :is(a, button) { gap: 4px; font-size: 11px; }
 }
+.profile-identity {
+  margin: 14px 0 2px;
+  text-align: center;
+  color: var(--secondary);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.profile-identity h1 {
+  margin: 0 0 5px;
+  color: var(--ink);
+  font: 600 25px/1.2 var(--site-font);
+  letter-spacing: -.025em;
+}
+.profile-school { font-size: 14px; }
+.about-heading, .research-topics-heading {
+  color: var(--ink);
+  font: 400 30px/1.2 var(--site-font);
+  letter-spacing: -.035em;
+  margin: 0;
+}
+.research-topics-heading { font-size: 25px; margin-top: 20px; }
+.rednote-short, .compact-icon { display: none; }
 @media (max-width: 700px) {
+  #about {
+    --profile-color: #103650;
+    --profile-font: "Crimson Pro", Georgia, "PingFang SC", "Microsoft YaHei", serif;
+  }
+  [data-theme="dark"] #about { --profile-color: var(--link); }
   #about aside {
     max-width: none;
     margin-bottom: 12px;
   }
+  .about-heading, .research-topics-heading {
+    display: block;
+    margin: 12px 0 0;
+    color: var(--ink);
+    font: 700 23px/1.25 var(--profile-font);
+    letter-spacing: normal;
+  }
+  .about-heading { text-transform: capitalize; }
+  .research-topics-heading { font-size: 20px; margin-top: 18px; }
+  .rednote-full { display: none; }
   .portrait-frame > img { width: clamp(88px, 24vw, 108px); }
+  .profile-identity {
+    font: 500 17px/1.45 var(--profile-font);
+    margin: 26px 0 15px;
+  }
+  .profile-identity h1 {
+    color: var(--profile-color);
+    letter-spacing: normal;
+    font: 700 27px/1.2 var(--profile-font);
+    margin: 0 0 20px;
+  }
+  .profile-school { font-size: 15px; margin-top: 2px; }
   .profile-links {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 7px;
+    gap: 6px;
     padding: 0;
-    margin-top: 16px;
   }
   .profile-links :is(a, button) {
-    min-height: 44px;
+    min-height: 30px;
     box-sizing: border-box;
     margin: 0;
-    gap: 6px;
-    padding-inline: clamp(6px, 4vw, 24px) 2px;
+    gap: 7px;
+    padding-inline: clamp(8px, 4.25vw, 24px) 2px;
     border: 1px solid var(--line);
     border-radius: 9px;
     background: var(--surface);
-    box-shadow: 0 2px 4px #1437600a;
-    font-size: clamp(12px, 3.5vw, 14px);
+    box-shadow: 0 1px 3px #1437600c;
+    color: var(--profile-color);
+    font: 500 12px/1.25 var(--profile-font);
+    position: relative;
   }
-  .profile-links .icon { width: 1.2em; height: 1.2em; }
+  /* Extend the touch area into the gap without overlapping adjacent rows. */
+  .profile-links :is(a, button)::after { content: ""; position: absolute; inset: -4px 0; }
+  .profile-links .icon { width: 14px; height: 14px; color: inherit; }
+  .profile-links .compact-icon + .icon { display: none; }
+  .profile-links .compact-icon { display: block; }
   .profile-links .orcid { order: 1; }
   .profile-links #cv-link { order: 2; }
+  .rednote-short { display: inline; }
 }
 @media (max-width: 359px) {
-  .profile-links :is(a, button) { padding-left: 7px; gap: 5px; }
+  .profile-links :is(a, button) { padding-left: 8px; gap: 5px; }
 }
 #wechat-view {
   width: min(350px, calc(100vw - 36px));
@@ -116,11 +172,9 @@ body .glass-nav a[aria-current] { color: var(--link); }
 #wechat-id { font: 500 16px/1.4 ui-monospace, monospace; background: transparent; color: var(--ink); border: none; min-width: 0; flex: 1; padding: 0 8px; }
 #wechat-copy { display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 9px; padding: 8px 11px; background: var(--link); color: var(--page); font-weight: 500; }
 #wechat-view a { font-weight: 500; color: var(--link); }
-#astronaut-btn svg { width: 15px; height: 15px; }
 .biography .profile-metric img { height: 18px; margin-left: 5px; vertical-align: -.22em; border-radius: 4px; }
 [data-theme="dark"] .biography p > img { background: white; border-radius: 50%; }
-html:lang(zh) .biography h1, html:lang(zh) #academic-content h2 { letter-spacing: .015em; }
-html:lang(zh) #astronaut-btn { letter-spacing: -.02em; }
+html:lang(zh) .about-heading, html:lang(zh) #academic-content h2 { letter-spacing: .015em; }
 #academic-content .news-entry { line-height: 1.65; }
 .news-entry strong { color: var(--ink); font-weight: 550; }
 #news-archive button svg { width: 18px; height: 18px; }

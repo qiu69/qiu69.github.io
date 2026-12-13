@@ -7,12 +7,11 @@ lang: en
 {% include profile.html %}
 
 <div class="biography" markdown="1">
-<div class="profile-names">
-  <h1 id="profile-name">{{ page.profile_name | default: site.title }}</h1>
-  <button type="button" id="astronaut-btn" title="{% if is_zh %}复制简介{% else %}Copy biography{% endif %}">{% if is_zh %}{{ site.title }}{% else %}{{ site.name_zh }}{% endif %} {% include icon.html name="copy" %}</button>
-</div>
+<h2 class="about-heading">About me</h2>
 
 I am currently a Ph.D. student (from fall 2023) at the [School of Data Science and Engineering](https://dase.ecnu.edu.cn/) of <img src="{{ '/assets/img/ecnu.png' | relative_url }}" alt=""> [East China Normal University](https://www.ecnu.edu.cn/) and a member of the [Decision Intelligence Lab](https://decisionintelligence.github.io/index), advised by Prof. [Jilin Hu](https://hujilin1229.github.io/) and Prof. [Bin Yang](https://binyangdk.github.io/). I also work closely with Prof. [Christian S. Jensen](https://csj.cs.aau.dk/).
+
+<h3 class="research-topics-heading">Research Topics</h3>
 
 My research interests cover Time Series Analysis and Deep Learning. I am currently working on foundation time series models, and time series benchmarking. In addition to pure research, I also dedicate myself to promoting research on valuable real-world applications. My research aims to contribute to the advancement of intelligent systems capable of handling massive and complicated temporal data across domains, including finance, industry, and environment. For more information, you may take a look at my {% include profile_metrics.html %}.
 

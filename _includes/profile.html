@@ -7,5 +7,10 @@
   <div class="portrait-frame">
     <img src="{{ site.avatar | remove_first: './' | relative_url }}" alt="{{ display_name }}" width="248" height="248">
   </div>
+  <div class="profile-identity">
+    <h1><button type="button" id="profile-name" title="{% if is_zh %}复制简介{% else %}Copy biography{% endif %}">{{ display_name }}</button></h1>
+    <div>{{ page.profile_position | default: site.position }}</div>
+    <div class="profile-school">{{ page.profile_affiliation | default: site.affiliation }}</div>
+  </div>
   {% include profile_links.html %}
 </aside>

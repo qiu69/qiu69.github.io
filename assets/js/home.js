@@ -60,7 +60,7 @@
       }
     };
   }
-  byId('astronaut-btn').onclick = () => {
+  byId('profile-name').onclick = () => {
     const paragraphs = Array.from(document.querySelectorAll('.biography p'), p => p.innerText);
     copyBiography([byId('profile-name').textContent, ...paragraphs].join('\n\n'));
   };

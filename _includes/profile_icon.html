@@ -1,0 +1,20 @@
+<svg class="icon compact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  {% case include.name %}
+  {% when 'mail' %}
+    <path d="M1 7V6q0-2 2-2h18q2 0 2 2v1l-11 7zM1 9l11 7 11-7v9q0 2-2 2H3q-2 0-2-2z"/>
+  {% when 'cv' %}
+    <text x="12" y="17" text-anchor="middle" font-size="15" font-family="Outfit, Arial, sans-serif" font-weight="900">CV</text>
+  {% when 'googlescholar' %}
+    <path d="m2 8 7-6h12l-7 6zM19 4h1v9h-1z"/>
+    <text x="11" y="16" text-anchor="middle" font-size="20" font-family="Georgia, serif">g</text>
+  {% when 'dblp' %}
+    <ellipse cx="12" cy="5" rx="9.5" ry="3.5"/>
+    <path d="M2.5 7.7c3.6 3.2 15.4 3.2 19 0v4c0 4.7-19 4.7-19 0zm0 6.7c3.6 3.2 15.4 3.2 19 0v4.2c0 4.7-19 4.7-19 0z"/>
+  {% when 'linkedin' %}
+    <path fill-rule="evenodd" d="M4 2h16q2 0 2 2v16q0 2-2 2H4q-2 0-2-2V4q0-2 2-2zM5 10v9h3v-9zm1.5-5.2a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 1 0 0-3.4zM10 10v9h3v-5.1c0-2.3 3.2-2.6 3.2 0V19H19v-5.7c0-4-4-4.6-6-2V10z"/>
+  {% when 'xiaohongshu' %}
+    <path d="M1 6Q4 2 12 1q6 3 10 17l1 5-6-1C9 20 5 15 1 6Z"/>
+  {% endcase %}
+</svg>
+{% assign profile_icon_name = include.name %}
+{% include icon.html name=profile_icon_name %}
