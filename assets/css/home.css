@@ -28,16 +28,6 @@ button { cursor: pointer; border: none; padding: 0; color: inherit; font: inheri
 .reading-progress { background: var(--accent); }
 .glass-nav-indicator { background: linear-gradient(145deg,#eaf4ff,#daeaff88); }
 body .glass-nav a[aria-current] { color: var(--link); }
-@media (min-width: 701px) {
-  .profile::after {
-    content: "";
-    grid-area: 1 / 2;
-    place-self: stretch center;
-    width: 1px;
-    background: linear-gradient(transparent, var(--link) 24%, var(--link) 76%, transparent);
-    opacity: .32;
-  }
-}
 .portrait-frame > img {
   width: 80%;
   margin-inline: auto;

@@ -462,6 +462,15 @@ body {--edge:32px;padding:clamp(94px,11vh,112px) var(--edge) 0}
 body #academic-content,.profile {width:100%;max-width:800px!important;margin:auto}
 .profile {display:grid;grid-template-columns:minmax(0,1fr) 7% 31%;align-items:start;scroll-margin-top:160px;margin-bottom:42px}
 .profile aside {grid-area:1 / 3;min-width:0;animation:hero-arrive .7s var(--ease) both}
+.profile .biography { grid-area: 1 / 1; }
+.profile::after {
+  content: "";
+  grid-area: 1 / 2;
+  place-self: stretch center;
+  width: 1px;
+  background: linear-gradient(transparent, var(--link) 24%, var(--link) 76%, transparent);
+  opacity: .32;
+}
 .portrait-frame {position:relative;isolation:isolate}
 .portrait-frame>img {display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:21px}
 .profile-meta {text-align:center;margin-top:14px}
@@ -954,6 +963,7 @@ html:has(#intro-story[open]) {overflow:hidden}
   body {padding-top: 74px}
   .glass-header {top: 10px}
   .profile {display: flex; flex-direction: column; gap: 0; margin-bottom: 26px}
+  .profile::after {content: none}
   .profile .biography {display: contents}
   .profile-names {order: -1; width: 100%; justify-content: center; column-gap: 10px; margin-bottom: 14px}
   .biography h1 {font-size: clamp(23px, 7.5vw, 34px)}
