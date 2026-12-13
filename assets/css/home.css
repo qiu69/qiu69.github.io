@@ -337,6 +337,11 @@ html[data-theme="dark"] #academic-content :is(#projects, #service) {
   #publications papertitle { font-size: 18px; }
   #publications .publication-authors, #all-news, .section-line a { font-size: 14px; }
   #academic-content .news-date-badge, #awards time { font-size: 13px; }
+  .news-date-badge { white-space: nowrap; }
+  html:lang(zh) .news-date-badge {
+    min-width: calc(6ch + 2.5em);
+    word-spacing: -.45em;
+  }
   #awards time { line-height: 24px; }
 }
 #visitor-map { margin: 32px auto 0; text-align: center; }
@@ -378,6 +383,3 @@ html:has(dialog[open]) { overflow: hidden; }
 /* Keep the moving indicator inside the glass rim as the viewport changes. */
 .glass-nav { overflow: clip; }
 .glass-nav a:focus-visible { outline-offset: -2px; }
-@media (max-width: 700px) {
-  html:lang(zh) .news-date-badge { white-space: nowrap; }
-}

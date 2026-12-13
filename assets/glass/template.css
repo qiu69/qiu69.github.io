@@ -733,7 +733,7 @@ body #academic-content heading:first-of-type {margin-top:0}
 @media(max-width:560px){
  #academic-content :is(.reading-section,.experience-section) {margin-bottom:32px}
  #academic-content h2 {font-size:25px}
- #academic-content .news-entry {grid-template-columns:1fr;gap:3px}
+ #academic-content .news-entry {grid-template-columns:max-content minmax(0,1fr);column-gap:12px}
  #publications tr[data-tags] {grid-template-columns:minmax(0,1fr);gap:9px}
  #publications .paper-media {width:45%!important}
  .zoom-figure span {opacity:1}
