@@ -326,7 +326,7 @@ html[data-theme="dark"] #academic-content :is(#projects, #service) {
   }
   #about .biography p, #academic-content .news-entry, #publications td p,
   #projects ul, #service li, #awards li {
-    font: 400 16px/1.55 var(--site-font);
+    font: 400 15px/1.55 var(--site-font);
     overflow-wrap: anywhere;
   }
   #about .biography p a, #academic-content .news-entry a,
