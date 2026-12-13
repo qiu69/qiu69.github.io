@@ -460,8 +460,8 @@ body heading[id] {scroll-margin-top:110px;}
 /* Profile and reading column */
 body {--edge:32px;padding:clamp(94px,11vh,112px) var(--edge) 0}
 body #academic-content,.profile {width:100%;max-width:800px!important;margin:auto}
-.profile {display:grid;grid-template-columns:31% minmax(0,1fr);gap:7%;align-items:start;scroll-margin-top:160px;margin-bottom:42px}
-.profile aside {min-width:0;animation:hero-arrive .7s var(--ease) both}
+.profile {display:grid;grid-template-columns:minmax(0,1fr) 7% 31%;align-items:start;scroll-margin-top:160px;margin-bottom:42px}
+.profile aside {grid-area:1 / 3;min-width:0;animation:hero-arrive .7s var(--ease) both}
 .portrait-frame {position:relative;isolation:isolate}
 .portrait-frame>img {display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:21px}
 .profile-meta {text-align:center;margin-top:14px}
@@ -571,7 +571,7 @@ body .mountain-footer {width:calc(100% + 2 * var(--edge));margin-inline:calc(-1 
 
 body #academic-content heading {margin:36px 0 10px}
 body #academic-content heading:first-of-type {margin-top:0}
-@media(max-width:900px){body {--edge:24px}.profile {grid-template-columns:33% 1fr;gap:5%}}
+@media(max-width:900px){body {--edge:24px}.profile {grid-template-columns:minmax(0,1fr) 5% 33%}}
 @media(max-width:700px){body {--edge:19px;padding-top:84px}.profile {display:block;max-width:520px!important;margin-bottom:32px}.profile aside {max-width:285px;margin:0 auto 20px}.biography h1 {font-size:clamp(28px,7.8vw,36px)}.profile-names {column-gap:12px}#astronaut-btn {font-size:18px;gap:5px}.biography {text-align:left}}
 @media(prefers-reduced-motion:reduce){.profile * {animation:none!important}}
 /* A shared reading column and interactive lists. */

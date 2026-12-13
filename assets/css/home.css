@@ -28,6 +28,16 @@ button { cursor: pointer; border: none; padding: 0; color: inherit; font: inheri
 .reading-progress { background: var(--accent); }
 .glass-nav-indicator { background: linear-gradient(145deg,#eaf4ff,#daeaff88); }
 body .glass-nav a[aria-current] { color: var(--link); }
+@media (min-width: 701px) {
+  .profile::after {
+    content: "";
+    grid-area: 1 / 2;
+    place-self: stretch center;
+    width: 1px;
+    background: linear-gradient(transparent, var(--link) 24%, var(--link) 76%, transparent);
+    opacity: .32;
+  }
+}
 .portrait-frame > img {
   width: 80%;
   margin-inline: auto;
@@ -99,6 +109,7 @@ body .glass-nav a[aria-current] { color: var(--link); }
   margin: 0;
 }
 .research-topics-heading { font-size: 22px; margin-top: 20px; }
+.biography .research-topics-heading + p + p { margin-top: 1em; }
 .rednote-short, .compact-icon { display: none; }
 @media (max-width: 700px) {
   #about {
@@ -110,7 +121,7 @@ body .glass-nav a[aria-current] { color: var(--link); }
     max-width: none;
     margin-bottom: 12px;
   }
-  .about-heading { text-transform: capitalize; margin-top: 12px; }
+  .about-heading { margin-top: 12px; }
   .research-topics-heading { margin-top: 18px; }
   .rednote-full { display: none; }
   .portrait-frame > img { width: clamp(88px, 24vw, 108px); }
@@ -320,7 +331,7 @@ html[data-theme="dark"] #academic-content :is(#projects, #service) {
     letter-spacing: -.025em;
   }
   .research-topics-heading, #service h3 {
-    font: 550 20px/1.3 var(--site-font);
+    font: 500 18px/1.3 var(--site-font);
     letter-spacing: -.015em;
   }
   #about .biography p, #academic-content .news-entry, #publications td p,

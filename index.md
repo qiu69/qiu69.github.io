@@ -7,13 +7,15 @@ lang: en
 {% include profile.html %}
 
 <div class="biography" markdown="1">
-<h2 class="about-heading"><span class="heading-emoji" aria-hidden="true">👋</span>About me</h2>
+<h2 class="about-heading"><span class="heading-emoji" aria-hidden="true">👋</span>About Me</h2>
 
 I am currently a Ph.D. student (from fall 2023) at the [School of Data Science and Engineering](https://dase.ecnu.edu.cn/) of <img src="{{ '/assets/img/ecnu.png' | relative_url }}" alt=""> [East China Normal University](https://www.ecnu.edu.cn/) and a member of the [Decision Intelligence Lab](https://decisionintelligence.github.io/index), advised by Prof. [Jilin Hu](https://hujilin1229.github.io/) and Prof. [Bin Yang](https://binyangdk.github.io/). I also work closely with Prof. [Christian S. Jensen](https://csj.cs.aau.dk/).
 
 <h3 class="research-topics-heading"><span class="heading-emoji" aria-hidden="true">🔍</span>Research Topics</h3>
 
-My research interests cover Time Series Analysis and Deep Learning. I am currently working on foundation time series models, and time series benchmarking. In addition to pure research, I also dedicate myself to promoting research on valuable real-world applications. My research aims to contribute to the advancement of intelligent systems capable of handling massive and complicated temporal data across domains, including finance, industry, and environment. For more information, you may take a look at my {% include profile_metrics.html %}.
+My research interests cover Time Series Analysis and Deep Learning. I am currently working on foundation time series models, and time series benchmarking. In addition to pure research, I also dedicate myself to promoting research on valuable real-world applications.
+
+My research aims to contribute to the advancement of intelligent systems capable of handling massive and complicated temporal data across domains, including finance, industry, and environment. For more information, you may take a look at my {% include profile_metrics.html %}.
 
 </div>
 </section>
