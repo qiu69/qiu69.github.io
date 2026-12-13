@@ -2,7 +2,7 @@
 {% assign tag_labels = site.data.publication_tags[tag_lang] %}
 <section class="reading-section" id="research-heading">
   <div class="section-line">
-    <h2>{% if is_zh %}论文发表{% else %}Publications{% endif %}</h2>
+    <h2><span class="heading-emoji" aria-hidden="true">📝</span>{% if is_zh %}论文发表{% else %}Publications{% endif %}</h2>
     <a href="{{ site.google_scholar }}">{% include icon.html name="services" %} Google Scholar ↗</a>
   </div>
   <div class="publication-tag-board" hidden>

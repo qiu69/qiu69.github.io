@@ -1,0 +1,11 @@
+section-emoji.woff2 contains eight glyphs from Twemoji Mozilla 0.6.0.
+The font was subset and converted to WOFF2 using FontTools.
+
+Twemoji artwork by Twitter and other contributors
+https://github.com/twitter/twemoji
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Font project and license information
+https://github.com/mozilla/twemoji-colr
+https://github.com/mozilla/twemoji-colr/blob/master/LICENSE.md

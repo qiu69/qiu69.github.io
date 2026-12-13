@@ -79,6 +79,19 @@ body .glass-nav a[aria-current] { color: var(--link); }
   letter-spacing: -.025em;
 }
 .profile-school { font-size: 14px; }
+/* Native emoji first, then the eight local glyphs for systems without them. */
+@font-face {
+  font-family: "Section Emoji";
+  src: url("../glass/fonts/section-emoji.woff2") format("woff2");
+  font-display: swap;
+}
+.heading-emoji {
+  display: inline-block;
+  margin-inline-end: .32em;
+  font: normal .9em/1 "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Section Emoji", sans-serif;
+  letter-spacing: normal;
+  vertical-align: -.06em;
+}
 .about-heading, .research-topics-heading {
   color: var(--ink);
   font: 400 30px/1.2 var(--site-font);

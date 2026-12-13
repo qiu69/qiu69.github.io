@@ -7,11 +7,11 @@ lang: en
 {% include profile.html %}
 
 <div class="biography" markdown="1">
-<h2 class="about-heading">About me</h2>
+<h2 class="about-heading"><span class="heading-emoji" aria-hidden="true">👋</span>About me</h2>
 
 I am currently a Ph.D. student (from fall 2023) at the [School of Data Science and Engineering](https://dase.ecnu.edu.cn/) of <img src="{{ '/assets/img/ecnu.png' | relative_url }}" alt=""> [East China Normal University](https://www.ecnu.edu.cn/) and a member of the [Decision Intelligence Lab](https://decisionintelligence.github.io/index), advised by Prof. [Jilin Hu](https://hujilin1229.github.io/) and Prof. [Bin Yang](https://binyangdk.github.io/). I also work closely with Prof. [Christian S. Jensen](https://csj.cs.aau.dk/).
 
-<h3 class="research-topics-heading">Research Topics</h3>
+<h3 class="research-topics-heading"><span class="heading-emoji" aria-hidden="true">🔍</span>Research Topics</h3>
 
 My research interests cover Time Series Analysis and Deep Learning. I am currently working on foundation time series models, and time series benchmarking. In addition to pure research, I also dedicate myself to promoting research on valuable real-world applications. My research aims to contribute to the advancement of intelligent systems capable of handling massive and complicated temporal data across domains, including finance, industry, and environment. For more information, you may take a look at my {% include profile_metrics.html %}.
 
@@ -21,7 +21,7 @@ My research interests cover Time Series Analysis and Deep Learning. I am current
 <main id="academic-content" markdown="1">
 <section id="news" class="reading-section">
   <div class="section-line">
-    <h2>News</h2>
+    <h2><span class="heading-emoji" aria-hidden="true">🔥</span>News</h2>
     <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">All news</button>
   </div>
   <ul class="updates">
@@ -63,7 +63,7 @@ My research interests cover Time Series Analysis and Deep Learning. I am current
   <dialog id="news-archive" aria-labelledby="news-archive-title">
     <div class="archive-panel">
       <header>
-        <h2 id="news-archive-title">{% if is_zh %}全部动态{% else %}All news{% endif %}</h2>
+        <h2 id="news-archive-title"><span class="heading-emoji" aria-hidden="true">🔥</span>{% if is_zh %}全部动态{% else %}All news{% endif %}</h2>
         <button type="button" aria-label="{% if is_zh %}关闭{% else %}Close{% endif %}" autofocus>{% include icon.html name="close" %}</button>
       </header>
       <ul class="updates" tabindex="0"></ul>
@@ -75,7 +75,7 @@ My research interests cover Time Series Analysis and Deep Learning. I am current
 
 <section id="projects" class="page-section" markdown="1">
 
-<h2 id="projects-heading">Projects</h2>
+<h2 id="projects-heading"><span class="heading-emoji" aria-hidden="true">💻</span>Projects</h2>
 
 - [OpenTS](https://decisionintelligence.github.io/OpenTS/): A comprehensive and fair benchmarking of time series analytics.
 - EasyTime: Time Series Forecasting Made Easy.
@@ -85,7 +85,7 @@ My research interests cover Time Series Analysis and Deep Learning. I am current
 
 <section id="service" class="page-section" markdown="1">
 
-<h2>Services</h2>
+<h2><span class="heading-emoji" aria-hidden="true">📖</span>Services</h2>
 
 ### Workshop Organization
 
@@ -118,7 +118,7 @@ My research interests cover Time Series Analysis and Deep Learning. I am current
 </section>
 
 <section id="awards" class="page-section">
-  <h2>Awards and Honors</h2>
+  <h2><span class="heading-emoji" aria-hidden="true">🎖️</span>Awards and Honors</h2>
   <ul>
     <li><time>2026</time>{% include award_icon.html id="ecnu" %}<span><strong>President Scholarship, East China Normal University</strong></span></li>
     <li><time>2026</time>{% include award_icon.html id="neurips" %}<span><strong>NeurIPS 2026 Top Reviewer</strong></span></li>

@@ -12,11 +12,11 @@ profile_affiliation: 华东师范大学
 {% include profile.html %}
 
 <div class="biography" markdown="1">
-<h2 class="about-heading">关于我</h2>
+<h2 class="about-heading"><span class="heading-emoji" aria-hidden="true">👋</span>关于我</h2>
 
 我目前是 <img src="{{ '/assets/img/ecnu.png' | relative_url }}" alt=""> [华东师范大学](https://www.ecnu.edu.cn/) [数据科学与工程学院](https://dase.ecnu.edu.cn/) 的博士研究生（2023 年秋季入学），隶属于 [决策智能实验室](https://decisionintelligence.github.io/index)，导师为 [胡吉林教授](https://hujilin1229.github.io/) 和 [杨彬教授](https://binyangdk.github.io/)。同时，我也与 [Christian S. Jensen 教授](https://csj.cs.aau.dk/) 保持密切合作。
 
-<h3 class="research-topics-heading">研究方向</h3>
+<h3 class="research-topics-heading"><span class="heading-emoji" aria-hidden="true">🔍</span>研究方向</h3>
 
 我的研究兴趣主要集中在时间序列分析与深度学习。目前重点关注时间序列基础模型与时间序列评测基准，同时也持续推进面向真实应用场景的研究工作。
 
@@ -28,7 +28,7 @@ profile_affiliation: 华东师范大学
 <main id="academic-content" markdown="1">
 <section id="news" class="reading-section">
   <div class="section-line">
-    <h2>最新动态</h2>
+    <h2><span class="heading-emoji" aria-hidden="true">🔥</span>最新动态</h2>
     <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">全部动态</button>
   </div>
   <ul class="updates">
@@ -70,7 +70,7 @@ profile_affiliation: 华东师范大学
   <dialog id="news-archive" aria-labelledby="news-archive-title">
     <div class="archive-panel">
       <header>
-        <h2 id="news-archive-title">{% if is_zh %}全部动态{% else %}All news{% endif %}</h2>
+        <h2 id="news-archive-title"><span class="heading-emoji" aria-hidden="true">🔥</span>{% if is_zh %}全部动态{% else %}All news{% endif %}</h2>
         <button type="button" aria-label="{% if is_zh %}关闭{% else %}Close{% endif %}" autofocus>{% include icon.html name="close" %}</button>
       </header>
       <ul class="updates" tabindex="0"></ul>
@@ -82,7 +82,7 @@ profile_affiliation: 华东师范大学
 
 <section id="projects" class="page-section" markdown="1">
 
-<h2 id="projects-heading">项目</h2>
+<h2 id="projects-heading"><span class="heading-emoji" aria-hidden="true">💻</span>项目</h2>
 
 - [OpenTS](https://decisionintelligence.github.io/OpenTS/)：一个面向时间序列分析的综合性公平评测平台。
 - EasyTime：让时间序列预测更简单。
@@ -92,7 +92,7 @@ profile_affiliation: 华东师范大学
 
 <section id="service" class="page-section" markdown="1">
 
-<h2>服务</h2>
+<h2><span class="heading-emoji" aria-hidden="true">📖</span>服务</h2>
 
 ### 研讨会组织
 
@@ -125,7 +125,7 @@ profile_affiliation: 华东师范大学
 </section>
 
 <section id="awards" class="page-section">
-  <h2>荣誉奖项</h2>
+  <h2><span class="heading-emoji" aria-hidden="true">🎖️</span>荣誉奖项</h2>
   <ul>
     <li><time>2026</time>{% include award_icon.html id="ecnu" %}<span><strong>华东师范大学校长奖学金</strong></span></li>
     <li><time>2026</time>{% include award_icon.html id="neurips" %}<span><strong>NeurIPS 2026 Top Reviewer</strong></span></li>
