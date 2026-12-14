@@ -3,7 +3,7 @@
   <button type="button" aria-label="{% if is_zh %}关闭{% else %}Close{% endif %}">×</button>
 </dialog>
 <dialog id="cv-view" aria-label="CV">
-  <header><a href="{{ site.cv_link | remove_first: './' | relative_url }}" download>{% if is_zh %}下载简历{% else %}Download PDF{% endif %} ↓</a>
+  <header><a href="{{ page.cv_link | default: site.cv_link | remove_first: './' | relative_url }}" download>{% if is_zh %}下载简历{% else %}Download PDF{% endif %} ↓</a>
     <button type="button" aria-label="{% if is_zh %}关闭{% else %}Close{% endif %}">×</button>
   </header>
   <iframe title="CV"></iframe>

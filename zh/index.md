@@ -6,6 +6,7 @@ canonical: https://qiu69.github.io/zh/
 profile_name: 邱翔飞
 profile_position: 博士生
 profile_affiliation: 华东师范大学
+cv_link: assets/files/resume-xfqiu-zh.pdf
 ---
 
 <section id="about" class="profile" markdown="1">

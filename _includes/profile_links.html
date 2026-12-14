@@ -2,7 +2,7 @@
 {% assign xiaohongshu_url = profile_links.xiaohongshu | default: site["xiaohongshu"] %}
 <nav class="profile-links" aria-label="{% if is_zh %}联系方式与个人主页{% else %}Contact and profiles{% endif %}">
   <a href="mailto:{{ site.email | escape }}" title="{{ site.email | escape }}">{% include profile_icon.html name="mail" %}<span>{% if is_zh %}发邮件{% else %}Email{% endif %}</span></a>
-  <a id="cv-link" href="{{ site.cv_link | remove_first: './' | relative_url }}" aria-haspopup="dialog" aria-controls="cv-view">{% include profile_icon.html name="cv" %}<span>{% if is_zh %}简历{% else %}CV{% endif %}</span></a>
+  <a id="cv-link" href="{{ page.cv_link | default: site.cv_link | remove_first: './' | relative_url }}" aria-haspopup="dialog" aria-controls="cv-view">{% include profile_icon.html name="cv" %}<span>{% if is_zh %}简历{% else %}CV{% endif %}</span></a>
   {% if site.wechat %}
   <button type="button" id="wechat-link" aria-haspopup="dialog" aria-controls="wechat-view">{% include icon.html name="wechat" %}<span>{% if is_zh %}微信{% else %}WeChat{% endif %}</span></button>
   {% endif %}
