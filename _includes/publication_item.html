@@ -34,7 +34,7 @@
   {% assign note_suffix = link.notes | split: "(" | last | split: "," | first | remove: ")" | strip %}
 {% endif %}
 
-{% capture tag_ids %}{% if is_first_or_cofirst %}first-author|{% endif %}{% if collection == "benchmark" %}benchmark|{% elsif collection == "forecast" %}forecasting|{% elsif collection == "anomaly" %}anomaly-detection|{% elsif collection == "others" %}others|{% endif %}{% if link.notes and link.notes contains "CCF A" %}ccf-a|{% endif %}{% if link.conference_short == "arXiv" %}preprint|{% endif %}{% if note_suffix == "Spotlight" %}spotlight|{% endif %}{% if note_suffix == "Oral" %}oral|{% endif %}{% if note_suffix == "Best Paper Award Nomination" %}best-paper|{% endif %}{% if note_suffix == "PaperDigest Most Influential Paper" %}most-influential-paper|{% endif %}{% endcapture %}
+{% capture tag_ids %}{% if is_first_or_cofirst %}first-author|{% endif %}{% if collection == "benchmark" %}benchmark|{% elsif collection == "forecast" %}forecasting|{% elsif collection == "anomaly" %}anomaly-detection|{% elsif collection == "others" %}others|{% endif %}{% if link.notes and link.notes contains "CCF A" %}ccf-a|{% endif %}{% if link.conference_short == "arXiv" %}preprint|{% endif %}{% if note_suffix == "Spotlight" %}spotlight|{% endif %}{% if link.oral or note_suffix == "Oral" %}oral|{% endif %}{% if note_suffix == "Best Paper Award Nomination" %}best-paper|{% endif %}{% if note_suffix == "PaperDigest Most Influential Paper" %}most-influential-paper|{% endif %}{% endcapture %}
 {% assign tag_ids = tag_ids | split: "|" %}
 
 {% assign year = link.conference | split: " " | last | remove: "." %}
@@ -85,7 +85,9 @@
       {% for tag_id in tag_ids %}
         {% assign label = tag_labels[tag_id] %}
         {% if tag_id == 'spotlight' or tag_id == 'oral' %}
-          {% assign label = link.notes | split: 'Accepted (' | last | remove: ')' %}
+          {% if note_suffix == 'Spotlight' or note_suffix == 'Oral' %}
+            {% assign label = link.notes | split: 'Accepted (' | last | remove: ')' %}
+          {% endif %}
         {% elsif tag_id == 'most-influential-paper' %}
           {% assign label = label | prepend: 'PaperDigest ' %}
         {% elsif tag_id == 'best-paper' and is_zh == false %}

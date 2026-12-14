@@ -94,9 +94,17 @@ profile_affiliation: 华东师范大学
 
 <h2><span class="heading-emoji" aria-hidden="true">📖</span>服务</h2>
 
-### 研讨会组织
+### 学术会议组织
 
-- [ST-FM](https://st-fm-26.github.io/STxFM-MDM2026/#) Workshop at [MDM 2026](https://mdm-2026.github.io/)，Technical Chair，2026。
+- 分论坛主席，[中国人工智能学会](https://www.caai.cn/)青年科学家大会，2026 年。
+- 技术主席，[MDM](https://mdm-2026.github.io/) 大会 [ST-FM](https://st-fm-26.github.io/STxFM-MDM2026/#) 研讨会，2026 年。
+
+### 受邀报告
+
+- 桂林理工大学——应[封全喜教授](https://sci.glut.edu.cn/info/1087/5756.htm)邀请作学术报告。
+- 上海市大数据中心——受邀向中心主任杜守国作题为《时间序列变量建模策略》的报告。
+- CJSI 2026——受邀作题为《时序智能：从复杂时序建模到标准化测评》的报告。
+- CCML 2025——受邀在顶会顶刊论坛作报告。
 
 ### 会议程序委员会 / 审稿服务
 

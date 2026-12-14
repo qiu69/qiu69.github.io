@@ -89,9 +89,17 @@ My research aims to contribute to the advancement of intelligent systems capable
 
 <h2><span class="heading-emoji" aria-hidden="true">📖</span>Services</h2>
 
-### Workshop Organization
+### Conference and Workshop Organization
 
+- Chair of Parallel Sessions, [CAAI](https://www.caai.cn/) Young Scientists Conference, 2026.
 - Technical Chair, [ST-FM](https://st-fm-26.github.io/STxFM-MDM2026/#) Workshop at [MDM 2026](https://mdm-2026.github.io/), 2026.
+
+### Talks
+
+- Guilin University of Technology — Invited talk hosted by [Prof. Quanxi Feng](https://sci.glut.edu.cn/info/1087/5756.htm).
+- Shanghai Big Data Center — Invited talk for Director Shouguo Du titled “Channel Modeling Strategies for Time Series.”
+- CJSI 2026 — Invited talk titled “Time Series Intelligence: From Modeling Complex Time Series to Standardized Evaluation.”
+- CCML 2025 — Invited talk at the Top Conferences and Journals Forum.
 
 ### Conference PC member
 

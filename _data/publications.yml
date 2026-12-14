@@ -8,6 +8,7 @@ benchmark:
     bibtex: https://dblp.org/rec/journals/pvldb/QiuHZWDZGZJSY24.html?view=bibtex
     image: ./assets/img/TFB.png
     blog: https://mp.weixin.qq.com/s/OfZJtd3H3-TCkvBGATt0mA
+    oral: true
     notes: 🏆 PVLDB, CCF A, Accepted (Best Paper Award Nomination)
     
   - title: "TAB: Unified Benchmarking of Time Series Anomaly Detection Methods"
@@ -19,6 +20,7 @@ benchmark:
     bibtex: https://dblp.org/rec/journals/pvldb/QiuLQHZWLGZSHJY25.html?view=bibtex
     image: ./assets/img/TAB.png
 #    blog: https://mp.weixin.qq.com/s/OfZJtd3H3-TCkvBGATt0mA
+    oral: true
     notes: PVLDB, CCF A, Accepted
 
   - title: "TSFM-Bench: A Comprehensive and Unified Benchmark of Foundation Models for Time Series Forecasting"
@@ -30,6 +32,7 @@ benchmark:
     bibtex: https://dblp.org/rec/conf/kdd/0011Q00C0HGZJ025.html?view=bibtex
     blog: https://mp.weixin.qq.com/s/VhF9Xyt6e-XS5ervaA7tkA
     image: ./assets/img/FoundTS.png
+    oral: true
     notes: SIGKDD, CCF A, Accepted
 
   - title: "TFB-2: Benchmarking and Automated Ensemble for Time Series Forecasting"
@@ -47,6 +50,7 @@ benchmark:
     conference: IEEE International Conference on Data Engineering, 2027.
     pdf: https://arxiv.org/pdf/2609.24444
     image: ./assets/img/WPBench.png
+    oral: true
     notes: ICDE, CCF A, Accepted
 
   - title: "BITS: Rethinking Fair and Comprehensive Evaluation for Irregular Time Series Forecasting"
@@ -151,6 +155,7 @@ forecast:
     code: https://github.com/decisionintelligence/DUET
     bibtex: https://dblp.org/rec/conf/kdd/QiuW0GH025.html?view=bibtex
     blog: https://mp.weixin.qq.com/s/Yx9UJGFbU54QUwmYBbhr7w
+    oral: true
     notes: 🏆 SIGKDD, CCF A, Accepted (PaperDigest Most Influential Paper)
 
   - title: "AutoCTS++: zero-shot joint neural architecture and hyperparameter search for correlated time series forecasting"
@@ -204,6 +209,7 @@ forecast:
     bibtex: https://dblp.org/rec/conf/ijcai/QiuCWLHGJY26.html?view=bibtex
     blog: https://mp.weixin.qq.com/s/W2MwOZKKrD2Lj5wOgBLz0Q
     image: ./assets/img/CS4TS.png
+    oral: true
     notes: IJCAI, Core A*, Accepted
 
   - title: "Hermes: A Multi-Scale Spatial-Temporal Hypergraph Network for Stock Time Series Forecasting"
@@ -218,11 +224,12 @@ forecast:
 
   - title: "Enhancing Irregular Time Series Forecasting with Continuous-Time Modeling Framework"
     authors: Tianen Shen, Zhengyu Li, Yutong Li, <strong>Xiangfei Qiu</strong>, Xingjian Wu, Bin Yang, Jilin Hu
-    conference_short: arXiv
-    conference: arXiv preprint, 2026.
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence, 2027.
     pdf: https://arxiv.org/pdf/2607.28035
     bibtex: https://dblp.org/rec/journals/corr/abs-2607-28035.html?view=bibtex
     image: ./assets/img/WrapFlow.png
+    notes: AAAI, CCF A, Accepted
 
   - title: "XMatch: Enhancing Covariate-Aware Time Series Forecasting through Tree-Structured Exogenous Matching"
     authors: Ziyang Zhang, Hanyin Cheng, <strong>Xiangfei Qiu</strong>, Yang Shu, Bin Yang, Chenjuan Guo
@@ -297,6 +304,7 @@ anomaly:
     bibtex: https://dblp.org/rec/conf/icde/ZhangKQGHZJY26.html?view=bibtex
 #    code: https://github.com/decisionintelligence/TAB
     image: ./assets/img/EDAD.png
+    oral: true
 #    blog: https://mp.weixin.qq.com/s/OfZJtd3H3-TCkvBGATt0mA
     notes: ICDE, CCF A, Accepted
     
