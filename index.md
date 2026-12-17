@@ -27,7 +27,9 @@ My research aims to contribute to the advancement of intelligent systems capable
     <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">All news</button>
   </div>
   <ul class="updates">
+    <li class="news-entry"><span class="news-date-badge">Dec. 2026</span><span>Five of our papers have been accepted to <strong>ICLR 2027</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">Dec. 2026</span><span>I received the <strong>President Scholarship</strong> from East China Normal University.</span></li>
+    <li class="news-entry"><span class="news-date-badge">Dec. 2026</span><span>I received the <strong>Outstanding Individual Award for Promoting Academic Culture</strong> from East China Normal University.</span></li>
     <li class="news-entry"><span class="news-date-badge">Dec. 2026</span><span>Four of our papers have been accepted to <strong>AAAI 2027</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">Nov. 2026</span><span>One of our papers has been accepted to <strong>SIGKDD 2027</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">Oct. 2026</span><span>I have been recognized as a <strong>NeurIPS 2026 Top Reviewer</strong>.</span></li>
@@ -131,6 +133,7 @@ My research aims to contribute to the advancement of intelligent systems capable
   <h2><span class="heading-emoji" aria-hidden="true">🎖️</span>Awards and Honors</h2>
   <ul>
     <li><time>2026</time>{% include award_icon.html id="ecnu" %}<span><strong>President Scholarship, East China Normal University</strong></span></li>
+    <li><time>2026</time>{% include award_icon.html id="ecnu" %}<span><strong>Outstanding Individual Award for Promoting Academic Culture, East China Normal University</strong></span></li>
     <li><time>2026</time>{% include award_icon.html id="neurips" %}<span><strong>NeurIPS 2026 Top Reviewer</strong></span></li>
     <li><time>2026</time>{% include award_icon.html id="icml" %}<span><strong>ICML 2026 Silver Reviewer Award</strong></span></li>
     <li><time>2026</time>{% include award_icon.html id="ijcai" %}<span><strong>IJCAI 2026 Gold Tier Reviewer Award</strong></span></li>

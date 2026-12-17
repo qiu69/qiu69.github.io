@@ -33,7 +33,9 @@ cv_link: assets/files/resume-xfqiu-zh.pdf
     <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">全部动态</button>
   </div>
   <ul class="updates">
+    <li class="news-entry"><span class="news-date-badge">2026 年 12 月</span><span>我们有 5 篇论文被 <strong>ICLR 2027</strong> 接收。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 12 月</span><span>我获得了 <strong>华东师范大学校长奖学金</strong>。</span></li>
+    <li class="news-entry"><span class="news-date-badge">2026 年 12 月</span><span>我获评 <strong>华东师范大学学风建设优秀个人</strong>。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 12 月</span><span>我们有 4 篇论文被 <strong>AAAI 2027</strong> 接收。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 11 月</span><span>我们有 1 篇论文被 <strong>SIGKDD 2027</strong> 接收。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 10 月</span><span>我获评 <strong>NeurIPS 2026 Top Reviewer</strong>。</span></li>
@@ -137,6 +139,7 @@ cv_link: assets/files/resume-xfqiu-zh.pdf
   <h2><span class="heading-emoji" aria-hidden="true">🎖️</span>荣誉奖项</h2>
   <ul>
     <li><time>2026</time>{% include award_icon.html id="ecnu" %}<span><strong>华东师范大学校长奖学金</strong></span></li>
+    <li><time>2026</time>{% include award_icon.html id="ecnu" %}<span><strong>华东师范大学学风建设优秀个人</strong></span></li>
     <li><time>2026</time>{% include award_icon.html id="neurips" %}<span><strong>NeurIPS 2026 Top Reviewer</strong></span></li>
     <li><time>2026</time>{% include award_icon.html id="icml" %}<span><strong>ICML 2026 Silver Reviewer Award</strong></span></li>
     <li><time>2026</time>{% include award_icon.html id="ijcai" %}<span><strong>IJCAI 2026 Gold Tier Reviewer Award</strong></span></li>
