@@ -22,7 +22,7 @@
   scene: galaxies
   seconds: 7
   rows:
-    - [AAAI 2027 · SIGKDD 2027, AAAI 2027 · SIGKDD 2027, Four of our papers were accepted to AAAI and one to SIGKDD., 我们有 4 篇论文被 AAAI 接收，1 篇论文被 SIGKDD 接收。]
+    - [SIGKDD 2027, SIGKDD 2027, One of our papers was accepted to SIGKDD., 我们有 1 篇论文被 SIGKDD 接收。]
     - [December 2026, 2026 年 12 月, I received the President Scholarship from East China Normal University., 我获得了华东师范大学校长奖学金。]
 - title: [Get in touch, 交流与合作]
   scene: horizon

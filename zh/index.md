@@ -33,10 +33,7 @@ cv_link: assets/files/resume-xfqiu-zh.pdf
     <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">全部动态</button>
   </div>
   <ul class="updates">
-    <li class="news-entry"><span class="news-date-badge">2026 年 12 月</span><span>我们有 5 篇论文被 <strong>ICLR 2027</strong> 接收。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 12 月</span><span>我获得了 <strong>华东师范大学校长奖学金</strong>。</span></li>
-    <li class="news-entry"><span class="news-date-badge">2026 年 12 月</span><span>我获评 <strong>华东师范大学学风建设优秀个人</strong>。</span></li>
-    <li class="news-entry"><span class="news-date-badge">2026 年 12 月</span><span>我们有 4 篇论文被 <strong>AAAI 2027</strong> 接收。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 11 月</span><span>我们有 1 篇论文被 <strong>SIGKDD 2027</strong> 接收。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 10 月</span><span>我获评 <strong>NeurIPS 2026 Top Reviewer</strong>。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 9 月</span><span>我们的论文 “<a href="https://rdcu.be/N2CBSicSmYDa">TFB-2</a>: Benchmarking and Automated Ensemble for Time Series Forecasting” 被 <strong>VLDB Journal (VLDBJ) 2027</strong> 接收。</span></li>
@@ -48,6 +45,7 @@ cv_link: assets/files/resume-xfqiu-zh.pdf
     <li class="news-entry"><span class="news-date-badge">2026 年 5 月</span><span>我获得 <strong>IJCAI 2026 Gold Tier Reviewer Award</strong>。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 5 月</span><span>我们的综述论文 “<a href="https://arxiv.org/pdf/2502.10721">A Comprehensive Survey of Deep Learning for Multivariate Time Series Forecasting: A Channel Strategy Perspective</a>” 被 <strong>IJCAI 2026</strong> 接收。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 5 月</span><span>我们的论文 “<a href="https://arxiv.org/pdf/2509.14933">DAG</a>”、“<a href="https://arxiv.org/pdf/2602.00582">TFMixer</a>”、“<a href="https://arxiv.org/pdf/2602.00589">SEER</a>” 和 “<a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26bf/hu26bf.pdf">TeamWork</a>” 被 <strong>ICML 2026</strong> 接收。</span></li>
+    <li class="news-entry"><span class="news-date-badge">2026 年 4 月</span><span>我获评 <strong>华东师范大学学风建设优秀个人</strong>。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 4 月</span><span>我们的时间序列异常预测算法 <a href="https://arxiv.org/abs/2410.15997">TAP</a> 被 <strong>IEEE Transactions on Knowledge and Data Engineering (TKDE)</strong> 接收。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 4 月</span><span>时间序列应用平台 <a href="https://arxiv.org/pdf/2412.17603">EasyTime, ICDE 2025</a> 被 Paper Digest 评为 <a href="https://www.paperdigest.org/2026/03/most-influential-icde-papers-2026-03-version/">最具影响力论文</a>（397 篇接收论文中排名第 1）。</span></li>
     <li class="news-entry"><span class="news-date-badge">2026 年 1 月</span><span>我们的论文 “<a href="https://openreview.net/pdf?id=EO5jwQ5NCw">GCGNet</a>” 和 “<a href="https://arxiv.org/pdf/2509.23313">ASTGI</a>” 被 <strong>ICLR 2026</strong> 接收。</span></li>

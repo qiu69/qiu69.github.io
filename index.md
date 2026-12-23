@@ -27,10 +27,7 @@ My research aims to contribute to the advancement of intelligent systems capable
     <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">All news</button>
   </div>
   <ul class="updates">
-    <li class="news-entry"><span class="news-date-badge">Dec. 2026</span><span>Five of our papers have been accepted to <strong>ICLR 2027</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">Dec. 2026</span><span>I received the <strong>President Scholarship</strong> from East China Normal University.</span></li>
-    <li class="news-entry"><span class="news-date-badge">Dec. 2026</span><span>I received the <strong>Outstanding Individual Award for Promoting Academic Culture</strong> from East China Normal University.</span></li>
-    <li class="news-entry"><span class="news-date-badge">Dec. 2026</span><span>Four of our papers have been accepted to <strong>AAAI 2027</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">Nov. 2026</span><span>One of our papers has been accepted to <strong>SIGKDD 2027</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">Oct. 2026</span><span>I have been recognized as a <strong>NeurIPS 2026 Top Reviewer</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">Sep. 2026</span><span>Our paper "<a href="https://rdcu.be/N2CBSicSmYDa">TFB-2</a>: Benchmarking and Automated Ensemble for Time Series Forecasting" has been accepted by <strong>VLDB Journal (VLDBJ) 2027</strong>.</span></li>
@@ -42,6 +39,7 @@ My research aims to contribute to the advancement of intelligent systems capable
     <li class="news-entry"><span class="news-date-badge">May. 2026</span><span>I have received the <strong>IJCAI 2026 Gold Tier Reviewer Award</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">May. 2026</span><span>Our survey paper "<a href="https://arxiv.org/pdf/2502.10721">A Comprehensive Survey of Deep Learning for Multivariate Time Series Forecasting: A Channel Strategy Perspective</a>" has been accepted by <strong>IJCAI 2026</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">May. 2026</span><span>Our papers "<a href="https://arxiv.org/pdf/2509.14933">DAG</a>", "<a href="https://arxiv.org/pdf/2602.00582">TFMixer</a>", "<a href="https://arxiv.org/pdf/2602.00589">SEER</a>", and "<a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26bf/hu26bf.pdf">TeamWork</a>" have been accepted to <strong>ICML 2026</strong>.</span></li>
+    <li class="news-entry"><span class="news-date-badge">Apr. 2026</span><span>I received the <strong>Outstanding Individual Award for Promoting Academic Culture</strong> from East China Normal University.</span></li>
     <li class="news-entry"><span class="news-date-badge">Apr. 2026</span><span>Our time series anomaly prediction algorithm <a href="https://arxiv.org/abs/2410.15997">TAP</a> has been accepted by <strong>IEEE Transactions on Knowledge and Data Engineering (TKDE)</strong>.</span></li>
     <li class="news-entry"><span class="news-date-badge">Apr. 2026</span><span>Time series application platform (<a href="https://arxiv.org/pdf/2412.17603">EasyTime, ICDE25</a>) was selected as <a href="https://www.paperdigest.org/2026/03/most-influential-icde-papers-2026-03-version/">most influential papers</a> by Paper Digest (Rank 1st / 397 Accepted Papers).</span></li>
     <li class="news-entry"><span class="news-date-badge">Jan. 2026</span><span>Our papers "<a href="https://openreview.net/pdf?id=EO5jwQ5NCw">GCGNet</a>" and "<a href="https://arxiv.org/pdf/2509.23313">ASTGI</a>" have been accepted to <strong>ICLR 2026</strong>.</span></li>
